@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.epub
+*.pdf
+*.mobi
+*.azw3
+*.sqlite
+*.sqlite-*
+local/
+generated/
+.DS_Store

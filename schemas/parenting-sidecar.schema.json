@@ -1,0 +1,403 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "ir_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "pattern": "^CLM-[a-z0-9][a-z0-9-]+$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "ir_item": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "section": {
+                "enum": [
+                  "principles",
+                  "frameworks",
+                  "anti_patterns"
+                ]
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "section",
+              "id"
+            ]
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "recommendation",
+              "observation",
+              "definition",
+              "causal"
+            ]
+          },
+          "domain": {
+            "enum": [
+              "preparation",
+              "development",
+              "feeding",
+              "sleep",
+              "daily_care",
+              "behavior",
+              "relationships",
+              "safety",
+              "health",
+              "caregiver_wellbeing"
+            ]
+          },
+          "questions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "applicability": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "age": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "min_months": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 216
+                  },
+                  "max_months": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 216
+                  },
+                  "basis": {
+                    "enum": [
+                      "source_explicit",
+                      "inferred",
+                      "unknown"
+                    ]
+                  },
+                  "evidence_refs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 0
+                  }
+                },
+                "required": [
+                  "min_months",
+                  "max_months",
+                  "basis",
+                  "evidence_refs"
+                ]
+              },
+              "conditions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "evidence_refs": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "uniqueItems": true,
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "evidence_refs"
+                  ]
+                },
+                "minItems": 0
+              },
+              "exclusions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "evidence_refs": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "uniqueItems": true,
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "evidence_refs"
+                  ]
+                },
+                "minItems": 0
+              }
+            },
+            "required": [
+              "age",
+              "conditions",
+              "exclusions"
+            ]
+          },
+          "actions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence_refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "text",
+                "evidence_refs"
+              ]
+            },
+            "minItems": 0
+          },
+          "boundaries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence_refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "text",
+                "evidence_refs"
+              ]
+            },
+            "minItems": 0
+          },
+          "evidence_bindings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^E-[0-9]{2,}$"
+                },
+                "ir_evidence_index": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "relation": {
+                  "enum": [
+                    "supports",
+                    "qualifies",
+                    "contradicts"
+                  ]
+                },
+                "fields": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "pattern": "^/"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "ir_evidence_index",
+                "relation",
+                "fields"
+              ]
+            },
+            "minItems": 1
+          },
+          "risk": {
+            "enum": [
+              "routine",
+              "medical",
+              "urgent"
+            ]
+          },
+          "freshness": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "status": {
+                "enum": [
+                  "needs_current_check",
+                  "checked",
+                  "not_time_sensitive"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              }
+            },
+            "required": [
+              "status",
+              "reason",
+              "record_id"
+            ]
+          },
+          "review": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "status": {
+                "enum": [
+                  "unreviewed",
+                  "model_checked",
+                  "independently_reviewed"
+                ]
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              }
+            },
+            "required": [
+              "status",
+              "record_id"
+            ]
+          },
+          "lifecycle": {
+            "enum": [
+              "candidate",
+              "active",
+              "superseded",
+              "withdrawn"
+            ]
+          },
+          "open_questions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "claim_id",
+          "revision",
+          "ir_item",
+          "statement",
+          "kind",
+          "domain",
+          "questions",
+          "tags",
+          "applicability",
+          "actions",
+          "boundaries",
+          "evidence_bindings",
+          "risk",
+          "freshness",
+          "review",
+          "lifecycle",
+          "open_questions"
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "ir_id",
+    "synthetic",
+    "claims"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Parenting sidecar for upstream Knowledge IR v0.1",
+  "description": "育儿适配扩展。不得合并进上游 additionalProperties:false 的 IR；必须通过跨文件语义与引用检查。"
+}

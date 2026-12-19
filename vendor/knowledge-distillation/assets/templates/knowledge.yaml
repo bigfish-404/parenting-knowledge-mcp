@@ -1,0 +1,30 @@
+metadata:
+  id: replace-me
+  title: Replace me
+  domain: replace-me
+  ir_version: "0.1"
+  created_at: "YYYY-MM-DD"
+status:
+  maturity: draft
+sources: []
+usage:
+  purpose: personal_learning
+  visibility: private
+  source_retention: locators_only
+  publication_review: required
+  publication_constraints:
+    - no_source_text
+    - no_source_substitute_positioning
+    - review_cumulative_coverage
+boundary:
+  include: []
+  exclude: []
+principles: []
+frameworks: []
+anti_patterns: []
+open_questions: []
+artifact:
+  requested_level: auto
+  selected_level: level_1
+  rationale: Replace me
+  render_targets: [card]

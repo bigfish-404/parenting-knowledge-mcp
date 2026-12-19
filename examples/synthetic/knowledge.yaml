@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "id": "synthetic-parenting-example",
+    "title": "合成收纳案例（非真实书籍、非育儿建议）",
+    "domain": "parenting",
+    "ir_version": "0.1",
+    "created_at": "2026-12-19"
+  },
+  "status": {
+    "maturity": "draft"
+  },
+  "sources": [
+    {
+      "id": "synthetic-source",
+      "type": "other",
+      "reference": "examples/synthetic/source.txt（测试夹具）",
+      "access": "public"
+    }
+  ],
+  "usage": {
+    "purpose": "product_development",
+    "visibility": "private",
+    "source_retention": "transformed_notes",
+    "publication_review": "not_required"
+  },
+  "boundary": {
+    "include": [
+      "合成收纳句子的结构与证据测试"
+    ],
+    "exclude": [
+      "真实儿童建议",
+      "医学主张"
+    ]
+  },
+  "principles": [
+    {
+      "id": "PR-01",
+      "name": "合成动作",
+      "statement": "在本合成例子中，把绘本放回固定篮子。",
+      "evidence": [
+        {
+          "type": "citation",
+          "source_ref": "synthetic-source",
+          "locator": "example-section",
+          "verification_status": "source_supported",
+          "excerpt": "在本合成例子的收纳情境中，照护者可把绘本放回固定篮子。这里不提供适用月龄。",
+          "note": "本句为测试编写，不来自用户书籍。"
+        }
+      ]
+    }
+  ],
+  "frameworks": [],
+  "anti_patterns": [],
+  "open_questions": [
+    "合成案例未定义月龄，不能泛化。"
+  ],
+  "artifact": {
+    "requested_level": "level_1",
+    "selected_level": "level_1",
+    "rationale": "只验证一条有边界的合成主张，不产生育儿工作流。",
+    "render_targets": [
+      "card"
+    ]
+  }
+}
