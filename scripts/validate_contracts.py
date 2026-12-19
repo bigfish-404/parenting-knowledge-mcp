@@ -6,6 +6,7 @@ import hashlib
 import importlib.util
 import json
 import sys
+from functools import cache
 from pathlib import Path
 
 import yaml
@@ -47,13 +48,19 @@ def resolve_pointer(value, pointer: str):
     return value
 
 
+@cache
+def validators():
+    ir_schema = yaml.safe_load((UPSTREAM / "schemas/knowledge.schema.yaml").read_text())
+    side_schema = json.loads((ROOT / "schemas/parenting-sidecar.schema.json").read_text())
+    return Draft202012Validator(ir_schema, format_checker=FormatChecker()), Draft202012Validator(side_schema)
+
+
 def validate_pair(ir_path: Path, sidecar_path: Path) -> tuple[dict, dict]:
     ir = upstream.validate(ir_path)
-    ir_schema = yaml.safe_load((UPSTREAM / "schemas/knowledge.schema.yaml").read_text())
-    Draft202012Validator(ir_schema, format_checker=FormatChecker()).validate(ir)
+    ir_validator, side_validator = validators()
+    ir_validator.validate(ir)
     sidecar = json.loads(sidecar_path.read_text())
-    side_schema = json.loads((ROOT / "schemas/parenting-sidecar.schema.json").read_text())
-    Draft202012Validator(side_schema).validate(sidecar)
+    side_validator.validate(sidecar)
     require(sidecar["ir_id"] == ir["metadata"]["id"], "sidecar ir_id mismatch")
     seen = set()
     for claim in sidecar["claims"]:
