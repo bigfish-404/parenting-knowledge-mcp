@@ -87,7 +87,11 @@ def extract(job):
         if s['id'] not in {r[0] for r in rows}:
             gaps.setdefault(s['id'],'missing')
     if not name.endswith('-repair'):
-        (LOCAL/'drafts'/f'{name}.jsonl').write_text(''.join(encode(r)+'\n' for r in rows))
+        path=LOCAL/'drafts'/f'{name}.jsonl'
+        if path.exists() and list(map(json.loads,path.read_text().splitlines()))!=rows:
+            print(name, 'existing edits preserved, inspect local drafts', flush=True)
+            return rows,gaps
+        path.write_text(''.join(encode(r)+'\n' for r in rows))
         (LOCAL/'runs'/f'{name}.gaps').write_text(encode(gaps))
         print(name,len(group),len(rows),len(gaps),flush=True)
     return rows,gaps
@@ -114,7 +118,7 @@ def review(job):
         if not isinstance(out,list) or any(len(x)!=2 or type(x[0])!=int or not 0<=x[0]<len(cards) or not x[1] for x in out):
             raise ValueError('invalid review')
         return dict(out),result["recommendations"]
-    issues,actions=run_model(REVIEW+encode(payload),'review-'+name,validate)
+    issues,actions=run_model(REVIEW+f'共{len(cards)}张，编号从0至{len(cards)-1}。'+encode(payload),'review-'+name,validate)
     print(name,len(cards),len(issues),flush=True)
     return ({c['claim_id']:c['sha256'] for i,c in enumerate(cards) if i not in issues},
             {cards[i]['claim_id']:reason for i,reason in issues.items()},

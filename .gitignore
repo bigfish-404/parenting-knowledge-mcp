@@ -13,3 +13,4 @@ __pycache__/
 local/
 generated/
 .DS_Store
+.codex/config.toml
