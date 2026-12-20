@@ -2,7 +2,9 @@
 
 把育儿书籍整理为有证据、适用条件和边界的 **claim 卡片**，供家庭遇到具体问题时检索。范围覆盖全书全部主题。蒸馏模型指定为 **GPT-6.3 Astra (`gpt-6.3-astra`)**。
 
-**当前阶段：设计与数据契约基线。尚未完成全书语义蒸馏，MCP 服务尚未实现。** 仓库中的合成样例用于验证格式，不是育儿建议。
+本项目使用本地 EPUB 和已登录的 Codex CLI。先看[导入与蒸馏手册](docs/runbook.md)，再看[MCP 接入手册](docs/usage.md)。当前进度以 [#3](https://github.com/bigfish-404/parenting-knowledge-mcp/issues/3) 和 [#4](https://github.com/bigfish-404/parenting-knowledge-mcp/issues/4) 为准。早期设计文档保留当时的方案，实际运行采用 CLI，无需另配 API Key。
+
+查看本机进度请运行 `.venv/bin/python scripts/progress.py`。全书复核后运行 `.venv/bin/python scripts/coverage.py` 可核对有卡、未产卡和退回的范围。仅有当前版书证，涉及医疗或急救时须另查现行指南。
 
 ## 从这里看
 
@@ -55,3 +57,9 @@ PATH="$PWD/.venv/bin:$PATH" .venv/bin/python vendor/knowledge-distillation/scrip
 ## 工作记录
 
 决策、执行和验证记录写入 [GitHub issues](https://github.com/bigfish-404/parenting-knowledge-mcp/issues)。每次实施以 issue 为范围，记录候选、选择理由、输入版本、变更、验证和未完成部分。未来实现按 `issue-<编号>-<主题>` 建分支。
+
+## 第一版实测结果
+
+第七版 35 章共 660 个纳入处理的小节。47 批抽取后得到 2,862 张草稿，GPT-6.3 Astra 在独立上下文中复核后保留 [2,707 张卡](knowledge/claims/)，覆盖 657 节。两段导言和一个资源索引无独立主张。155 张未通过项保存在本机。图片内容没有做 OCR，尚未系统裁定跨章节分歧。
+
+在这台 Mac 的项目中已配置 parenting MCP。其他机器需要自行放入相同版本的 EPUB，按运行手册导入，再按接入手册构建索引，无需重新调用模型。仓库不含原始证据摘录和索引。
