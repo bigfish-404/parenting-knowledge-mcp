@@ -27,4 +27,4 @@ description: 将用户有权处理的育儿书籍蒸馏为有出处、年龄条�
 
 在当前实施 issue 写选择理由、批次范围、上游与原料版本、产物、检查结果和未完成部分。逐批续跑，不将解析成功报成蒸馏成功，不将模型自查报成人工或临床验证。
 
-原料、摘录和家庭档案存忽略的 local/；改写 claim 正本可进入私有 Git。无可用 GPT-6.3 凭据时可完成离线计划和解析，停止依赖真实模型的步骤并说明缺失条件。
+原料、摘录和家庭档案存忽略的 local/；改写 claim 正本可进入私有 Git。按 docs/runbook.md 使用已登录的 Codex CLI 运行 GPT-6.3。用 scripts/progress.py 查看批次断点，完成后用 scripts/coverage.py 对账。

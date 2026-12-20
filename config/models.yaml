@@ -1,16 +1,16 @@
 # 用户指定 6.3；不自动降级，不在配置中保存密钥。
 distillation:
   provider: openai
-  api: responses
+  transport: codex_exec
   model: gpt-6.3-astra
-  structured_output: true
+  output: locally_validated_json
   fallback_models: []
 review:
   model: gpt-6.3-astra
   isolation: separate_task
   # 只是运行目标；独立任务或人工/专业复核是否发生，由真实记录决定。
 runtime:
-  api_key_env: OPENAI_API_KEY
+  auth: codex_login
   max_transient_retries: 3
   max_structural_repairs: 1
-  initial_concurrency: 1
+  initial_concurrency: 5

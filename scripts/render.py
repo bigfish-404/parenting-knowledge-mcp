@@ -150,6 +150,8 @@ def render(root=ROOT):
                 (entry["status"] != "excluded") == section["eligible"],
                 f"section drift: {section['id']}")
     batches = read_rows(local / "drafts", sections)
+    rejected_path = local / "rejected.json"
+    rejected = json.loads(rejected_path.read_text()) if rejected_path.exists() else {}
     rec_path = local / "recommendations.json"
     recommendations = json.loads(rec_path.read_text()) if rec_path.exists() else {}
     reviewed_path = local / "reviewed.json"
@@ -181,6 +183,8 @@ def render(root=ROOT):
                 outputs[local / "ir" / key / p.name] = p.read_text()
             for _, card, source, review in items:
                 records.append(review)
+                if card["claim_id"] in rejected and card["lifecycle"] != "active":
+                    continue
                 pathname = root / "knowledge/claims" / card["domain"] / (card["claim_id"] + ".md")
                 require(pathname not in outputs, f"duplicate claim {pathname.name}")
                 outputs[pathname] = f"# {review['question']}\n\n```claim\n{dump(card | source)}```\n"
