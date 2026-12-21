@@ -8,7 +8,7 @@ import unittest
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
-from scripts.build_db import ROOT, build, digest, read_json
+from scripts.build_db import ROOT, build, digest, read_json, medical_path
 
 
 class MCPTests(unittest.IsolatedAsyncioTestCase):
@@ -41,12 +41,31 @@ class MCPTests(unittest.IsolatedAsyncioTestCase):
             self.path.write_text(chr(96)*3 + "claim\n" + json.dumps(card) + "\n" + chr(96)*3 + "\n")
         build(self.root)
 
+    def add_reviews(self):
+        local = self.root / "local"
+        h = digest("测试睡前程序".encode())
+        reviews = {"card-1": dict(status="conflict", statement_sha256=h, reason="合成冲突",
+                                  sources=[dict(title="测试", url="https://example.org/guide", date="未标注")]),
+                   "card-2": dict(status="unresolved", statement_sha256=h, reason="资料不足", sources=[])}
+        (local / "medical.json").write_text(json.dumps(reviews))
+        image = b"fixture-image-data"
+        sha = digest(image)
+        (local / "images/files").mkdir(parents=True)
+        (local / "images/files" / (sha + ".jpg")).write_bytes(image)
+        item = dict(id="img-0", file="f.jpg", sha256=sha, sections=["s0", "s0"], review="flagged",
+                    uncertain=True, text="图片文字", description="模拟识别描述", notes="模糊", kind="text")
+        catalog = dict(source_sha256="revision", model="fixture", images=[item])
+        (local / "images/index.json").write_text(json.dumps(catalog))
+        manifest = read_json(local / "manifest.json")
+        manifest["images"] = [dict(file="f.jpg", section="s0", present=True)] * 2
+        (local / "manifest.json").write_text(json.dumps(manifest))
+
     async def test_stdio(self):
         params = StdioServerParameters(command=sys.executable, args=[str(self.root / "scripts/server.py")])
         async with stdio_client(params) as (r, w), ClientSession(r, w) as session:
             await session.initialize()
             tools = await session.list_tools()
-            self.assertEqual(len(tools.tools), 7)
+            self.assertEqual(len(tools.tools), 9)
             self.assertTrue(all(t.annotations.readOnlyHint for t in tools.tools))
 
             async def call(name, **params):
@@ -75,12 +94,65 @@ class MCPTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(evidence["data"]["excerpt"], "睡前程序")
             alias = await call("search_evidence", query="孩子发烧怎么办")
             self.assertEqual(alias["data"]["sections"][0]["evidence_id"], "s0")
+            self.assertIsNone(c["medical_review"])
+            self.assertEqual((await call("search_images"))["status"], "not_found")
+            self.add_reviews()
+            self.assertEqual((await call("get_claim", claim_id="card-1"))["status"], "not_ready")
+            build(self.root)
+            medical = await call("get_medical_review", claim_id="card-1")
+            comparison = medical["data"]["medical_review"]
+            self.assertEqual(comparison["status"], "conflict")
+            self.assertEqual(comparison["sources"][0]["date"], "未标注")
+            self.assertTrue(medical["data"]["historical_source_only"])
+            query = await call("search_claims", query="睡前程序", medical_status="conflict")
+            self.assertEqual(len(query["data"]["claims"]), 1)
+            self.assertEqual(query["data"]["claims"][0]["medical_review"], comparison)
+            self.assertEqual(query["data"]["action_candidates"], [])
+            self.assertEqual(query["data"]["claims"][0]["image_ids"], ["img-0"])
+            self.assertEqual((await call("get_claim", claim_id="card-1"))["data"]["claim"]["medical_review"], comparison)
+            self.assertEqual((await call("get_conflicts", claim_id="card-1"))["data"]["medical_review"], comparison)
+            self.assertEqual((await call("search_claims", query="睡前程序", medical_status="xyz"))["status"], "bad_argument")
+            images = await call("search_images", query="图片文字", section_id="s0")
+            self.assertTrue(images["warnings"])
+            self.assertEqual(images["data"]["images"][0]["notes"], "模糊")
+            self.assertEqual(len(images["data"]["images"][0]["links"]), 1)
+            self.assertEqual((await call("search_images", image_id="../../"))["status"], "not_found")
+            coverage = (await call("get_coverage"))["data"]
+            self.assertEqual(coverage["image_reviews"], {"flagged": 1})
+            self.assertEqual(coverage["medical_reviews"], {"conflict": 1, "unresolved": 1})
+            published = self.root / "knowledge/medical/reviews.json"
+            published.parent.mkdir()
+            newer = read_json(self.root / "local/medical.json")
+            newer["card-1"]["status"] = "partial"
+            published.write_text(json.dumps(newer))
+            self.assertEqual((await call("get_coverage"))["status"], "not_ready")
+            build(self.root)
+            resolved = (await call("get_medical_review", claim_id="card-1"))["data"]
+            self.assertEqual(resolved["medical_review"]["status"], "partial")
+            self.assertTrue(resolved["historical_source_only"])
             (self.root / "local/revoked.json").write_text('["card-1"]')
             self.assertEqual((await call("get_claim", claim_id="card-1"))["status"], "not_found")
+            self.assertEqual((await call("get_medical_review", claim_id="card-1"))["status"], "not_found")
+            self.assertEqual((await call("get_coverage"))["data"]["medical_reviews"], {"unresolved": 1})
             self.source.write_text("[]")
             self.assertEqual((await call("get_coverage"))["status"], "evidence_drift")
             self.source.unlink()
             self.assertEqual((await call("get_coverage"))["status"], "source_unavailable")
+
+    def test_reject_stale_comparisons_and_images(self):
+        self.add_reviews()
+        local = self.root / "local"
+        path = local / "medical.json"
+        reviews = read_json(path)
+        initial = path.read_bytes()
+        reviews["card-1"]["statement_sha256"] = "wrong"
+        path.write_text(json.dumps(reviews))
+        with self.assertRaisesRegex(ValueError, "Invalid medical review"):
+            build(self.root)
+        path.write_bytes(initial)
+        next((local / "images/files").glob("*.jpg")).write_bytes(b"drift")
+        with self.assertRaisesRegex(ValueError, "Visual input drift"):
+            build(self.root)
 
     def test_atomic_rebuild(self):
         db = self.root / "generated/parenting.sqlite"
@@ -110,6 +182,12 @@ class LocalBook:
 
             coverage = await call("get_coverage", source_id="aap7")
             print("coverage", coverage)
+            if coverage["image_reviews"]:
+                first = (await call("search_images", limit=1))["images"][0]
+                lookup = await call("search_images", section_id=first["sections"][0], image_id=first["id"])
+                if lookup["images"][0]["sha256"] != first["sha256"]:
+                    raise RuntimeError("Visual evidence locator mismatch")
+                print("PASS: image locator and section lookup")
             checks = [("孩子发烧了怎么办", "发热"), ("宝宝睡前总闹怎么办", "睡"),
                       ("什么时候可以添加辅食", "辅食"), ("孩子老是拉肚子", "腹泻"),
                       ("两岁孩子乱发脾气", "发脾气"), ("打疫苗", "疫苗接种"),
@@ -133,6 +211,16 @@ class LocalBook:
             rows = [c for c in cards(ROOT) if c["lifecycle"] == "active"]
             if not rows:
                 raise RuntimeError("No active cards on disk")
+            if coverage["medical_reviews"]:
+                reviews = read_json(medical_path(ROOT))
+                for status in coverage["medical_reviews"]:
+                    cid = next(k for k, v in reviews.items() if v["status"] == status)
+                    record = await call("get_medical_review", claim_id=cid)
+                    card = (await call("get_claim", claim_id=cid))["claim"]
+                    if (record["medical_review"] != reviews[cid] or card["medical_review"] != reviews[cid]
+                            or card["actions"] or not card["historical_source_only"]):
+                        raise RuntimeError(f"External review mismatch for {cid}")
+                print("PASS: medical review and historical claim returned together for each status")
             samples = rows[::max(1, len(rows)//10)][:10]
             recalled = 0
             for c in samples:

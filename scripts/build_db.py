@@ -7,9 +7,11 @@ import sqlite3
 import tempfile
 import unicodedata
 from contextlib import closing
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 DB = Path("generated/parenting.sqlite")
+MEDICAL_STATUSES = ("consistent", "conflict", "partial", "unresolved")
 FENCE = re.compile(r"^" + chr(96)*3 + r"claim[ \t]*\n(.*?)^" + chr(96)*3 + r"\s*$", re.M | re.S)
 
 
@@ -30,13 +32,42 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def medical_path(root):
+    published = root / "knowledge/medical/reviews.json"
+    return published if published.is_file() else root / "local/medical.json"
+
+
 def release_basis(root):
     """Detect a newer import or rendered card set even while the old database exists."""
     state = {}
-    for name in ("manifest.json", "render-manifest.json", "reviewed.json"):
+    for name in ("manifest.json", "render-manifest.json", "reviewed.json", "images/index.json"):
         path = root / "local" / name
         state[name] = digest(path.read_bytes()) if path.is_file() else None
+    path = medical_path(root)
+    if path.is_file():
+        state[str(path.relative_to(root))] = digest(path.read_bytes())
     return state
+
+
+def medical_record(card, records):
+    """Bind the external comparison to the same sentence without changing the book's claim."""
+    cid = card["claim_id"]
+    if cid not in records:
+        return None
+    review = records.pop(cid)
+    if (review["statement_sha256"] != digest(card["statement"].encode())
+            or review["status"] not in MEDICAL_STATUSES
+            or not isinstance(review["reason"], str) or not review["reason"].strip()
+            or not isinstance(review["sources"], list)
+            or (review["status"] != "unresolved" and not review["sources"])):
+        raise ValueError(f"Invalid medical review for {cid}")
+    for source in review["sources"]:
+        if not all(isinstance(source[k], str) and source[k].strip() for k in ("url", "title", "date")):
+            raise ValueError(f"Incomplete medical citation for {cid}")
+        url = urlsplit(source["url"])
+        if url.scheme not in ("http", "https") or not url.hostname:
+            raise ValueError(f"Invalid medical citation URL for {cid}")
+    return review
 
 
 def cards(root):
@@ -57,6 +88,45 @@ def cards(root):
         yield json.loads(blocks[0])
     if expected is not None and found != expected.keys():
         raise ValueError("Missing cards listed in render manifest")
+
+
+def index_images(con, root, manifest, sections):
+    """Section links mean shared context, never support for the claim itself."""
+    ids = {sid: [] for sid in sections}
+    path = root / "local/images/index.json"
+    if not path.is_file():
+        return ids
+    catalog = read_json(path)
+    if catalog["source_sha256"] != manifest["sha256"]:
+        raise ValueError("Visual index belongs to another book revision")
+    expected = {}
+    for ref in manifest.get("images", []):
+        if ref["present"]:
+            expected.setdefault(ref["file"], set()).add(ref["section"])
+    if {image["file"] for image in catalog["images"]} != expected.keys():
+        raise ValueError("Incomplete image index")
+    for i, image in enumerate(catalog["images"], 1):
+        iid = image["id"]
+        if (not iid or not re.fullmatch("[0-9a-f]{64}", image["sha256"])
+                or image["review"] not in ("matched", "flagged", "pending")
+                or not isinstance(image["uncertain"], bool)
+                or image["file"] not in expected
+                or set(image["sections"]) != expected[image["file"]]):
+            raise ValueError(f"Invalid visual evidence {iid}")
+        source = path.parent / "files" / (image["sha256"] + ".jpg")
+        if source.resolve() != source or not source.is_file() or digest(source.read_bytes()) != image["sha256"]:
+            raise ValueError(f"Visual input drift {iid}")
+        links = []
+        for sid in dict.fromkeys(image["sections"]):
+            ids[sid].append(iid)
+            links.append(dict(section_id=sid, title=sections[sid]["title"], locator=sections[sid]["locator"]))
+            con.execute("INSERT INTO image_links VALUES(?,?)", (iid, sid))
+        payload = dict(image, model=catalog["model"], links=links)
+        con.execute("INSERT INTO images VALUES(?,?,?,?)",
+                    (iid, image["file"], image["review"], json.dumps(payload, ensure_ascii=False)))
+        text = " ".join([image["description"], image["text"], *[x["title"] for x in links]])
+        con.execute("INSERT INTO image_fts(rowid,terms) VALUES(?,?)", (i, " ".join(tokens(text))))
+    return ids
 
 
 def build(root=ROOT):
@@ -80,6 +150,11 @@ def build(root=ROOT):
     sha = hashlib.sha256(Path(__file__).read_bytes())
     sha.update(raw)
     sha.update(json.dumps(manifest, sort_keys=True).encode())
+    sha.update(json.dumps(basis, sort_keys=True).encode())
+    review_path = medical_path(root)
+    medical = read_json(review_path) if review_path.is_file() else {}
+    if not isinstance(medical, dict):
+        raise ValueError("Expected medical reviews indexed by claim ID")
     with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as f:
         tmp = Path(f.name)
     try:
@@ -88,7 +163,10 @@ def build(root=ROOT):
                 CREATE TABLE meta(payload TEXT NOT NULL);
                 CREATE TABLE sections(id TEXT PRIMARY KEY, chapter INTEGER, title TEXT, locator TEXT,
                                       eligible INTEGER, body TEXT);
-                CREATE TABLE claims(id TEXT PRIMARY KEY, sid TEXT, domain TEXT, payload TEXT);
+                CREATE TABLE claims(id TEXT PRIMARY KEY, sid TEXT, domain TEXT, payload TEXT, medical_status TEXT);
+                CREATE TABLE images(id TEXT PRIMARY KEY, file TEXT UNIQUE, review TEXT, payload TEXT);
+                CREATE TABLE image_links(iid TEXT, sid TEXT, PRIMARY KEY(sid,iid));
+                CREATE VIRTUAL TABLE image_fts USING fts5(terms,content='');
                 CREATE VIRTUAL TABLE evidence_fts USING fts5(title,body,content='');
                 CREATE VIRTUAL TABLE claim_fts USING fts5(questions,statement,context,content='');
             """)
@@ -98,6 +176,7 @@ def build(root=ROOT):
                 if s["eligible"] and s["text"].strip():
                     con.execute("INSERT INTO evidence_fts(rowid,title,body) VALUES(?,?,?)",
                                 (i, " ".join(tokens(s["title"])), " ".join(tokens(s["text"]))))
+            image_ids = index_images(con, root, manifest, section_by_id)
             count = 0
             drafted = set()
             for c in cards(root):
@@ -115,20 +194,25 @@ def build(root=ROOT):
                         and c["source_id"] == manifest["source_id"]
                         and 0 <= left < right <= len(s["text"])):
                     raise ValueError(f"Evidence mismatch {c['claim_id']}")
+                c["image_ids"] = image_ids[c["section_id"]]
+                review = c["medical_review"] = medical_record(c, medical)
                 payload = json.dumps(c, sort_keys=True, ensure_ascii=False)
                 sha.update(payload.encode())
                 count += 1
-                con.execute("INSERT INTO claims VALUES(?,?,?,?)",
-                            (c["claim_id"], s["id"], c["domain"], payload))
+                con.execute("INSERT INTO claims VALUES(?,?,?,?,?)",
+                            (c["claim_id"], s["id"], c["domain"], payload, review["status"] if review else None))
                 query_text = " ".join(c["questions"] + c["tags"])
                 con.execute("INSERT INTO claim_fts(rowid,questions,statement,context) VALUES(?,?,?,?)",
                             (count, " ".join(tokens(query_text)), " ".join(tokens(c["statement"])),
                              " ".join(tokens(s["title"]))))
+            if medical:
+                raise ValueError(f"Unmatched medical reviews: {len(medical)}")
             if basis != release_basis(root) or raw != sections_path.read_bytes():
                 raise ValueError("Snapshot inputs changed during build")
             metadata = dict(snapshot_id=sha.hexdigest()[:24], source_id=manifest["source_id"], basis=basis,
                             source_revision=manifest["sha256"], sections_sha256=digest(raw),
                             sections=len(sections), active=count, sections_with_drafts=len(drafted),
+                            image_files=len({x["file"] for x in manifest.get("images", [])}),
                             eligible=sum(bool(s["eligible"]) for s in sections))
             con.execute("INSERT INTO meta VALUES(?)", (json.dumps(metadata),))
         tmp.replace(target)
