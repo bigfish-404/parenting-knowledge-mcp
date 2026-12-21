@@ -1,0 +1,2896 @@
+[
+  {
+    "id": "img-731cc57eb9239a79",
+    "file": "images/calibre_cover.jpg",
+    "sha256": "90908e50a83930027d151abb0615ca1f8644951b48768f6063a4b757bac5362d",
+    "sections": [
+      "s5c814fb1f329"
+    ],
+    "kind": "text",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-f8cf23101907425c",
+    "file": "images/00040.jpg",
+    "sha256": "89ef3c6e371b2f0cb4806a004cff2de224a9bd143c691a6d55f0053d287d6c57",
+    "sections": [
+      "sfb070ae6df5b"
+    ],
+    "kind": "text",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-04c02cfc3fd5a6a3",
+    "file": "images/00047.jpg",
+    "sha256": "9211764f2587f759f7389fe799d7afae79d8fa932c4826534f4e74e98f185970",
+    "sections": [
+      "se5fde9177b44",
+      "se5fde9177b44"
+    ],
+    "kind": "other",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ade88d9be99a4dfe",
+    "file": "images/00054.jpg",
+    "sha256": "3c11fed5e1f4543511c48905f2ad173a4f0c0bb2146b800ab04c2137622a3365",
+    "sections": [
+      "sfc271beead6e"
+    ],
+    "kind": "text",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-16933430e6c18c96",
+    "file": "images/00061.jpg",
+    "sha256": "03dbed700fe3dfe6e1548abcff780921dc83d1aeb57af79db77927ef116eac39",
+    "sections": [
+      "sd41341b49750"
+    ],
+    "kind": "other",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4242ec82279dabf0",
+    "file": "images/00068.jpg",
+    "sha256": "428192a531076c7a5a93f99f80fdfa96a765e9238e4b41bc3b3c602c23fe5172",
+    "sections": [
+      "se4513d2e97cc"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-a1c5182c4ce60639",
+    "file": "images/00075.jpg",
+    "sha256": "cf07b933c09fdd5fce87d2124ab6f355cc4fa2db324d2457c1ef647b74d5fd8d",
+    "sections": [
+      "sf032c56f03ad"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4459009611ccdc23",
+    "file": "images/00081.jpg",
+    "sha256": "c68121d4c3bd0af901830f6da0586d6aa880b668f7b32beccd32b506d654f16b",
+    "sections": [
+      "s9c14ba906887"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f823e4b73225f7fe",
+    "file": "images/00087.jpg",
+    "sha256": "67dd01e324bc088ec1cce86e046d7287443ffd2394510b3927b71bc514099048",
+    "sections": [
+      "sbd6e82fa15bd"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f83c883ecbe6d5cd",
+    "file": "images/00093.jpg",
+    "sha256": "b6a06aaa465b89f18fb8407035da35ad14ed0835858cf095d9c0f9557ebec78d",
+    "sections": [
+      "s93fd4f8b2630"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-5c2797b43d95251e",
+    "file": "images/00111.jpg",
+    "sha256": "6eaf718cea91cdd8803a79e9c7b22c7a109ac06164918f4d6cce016cfa333991",
+    "sections": [
+      "s93fd4f8b2630"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-b7b6242cb88c6aca",
+    "file": "images/00117.jpg",
+    "sha256": "fe86f886dd7b1dd95f8019ed494256f1d73149405c53ec1b2552e6ecb0144b52",
+    "sections": [
+      "saf218b1de243"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-337cf1a94b807b33",
+    "file": "images/00123.jpg",
+    "sha256": "ec4126b4817f4a800c0116476359cd27479d79757f98913e7d5f6a855f2cf79c",
+    "sections": [
+      "sc7bd37dd7dfd"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4bb2b1099a2352bf",
+    "file": "images/00129.jpg",
+    "sha256": "79b3c2bebbbf62a58d25433b68189f38656959b3ad2462c58855a963c2d61fd2",
+    "sections": [
+      "sc7bd37dd7dfd"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-7c7a4dc7de68039f",
+    "file": "images/00135.jpg",
+    "sha256": "a44c49920c0465772700f8fdba030aca22b7bc06afab109e691af20c35e99426",
+    "sections": [
+      "sc7bd37dd7dfd"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-5ac04c0ea5c1f1de",
+    "file": "images/00141.jpg",
+    "sha256": "afef7372a63e50cbca41248b7920c82cd28ce12e7de3cac8c520a761293576d5",
+    "sections": [
+      "sbe6250adefdf"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-77f03bbae52e5c37",
+    "file": "images/00147.jpg",
+    "sha256": "bf896fc9ce54d96128f4e14e131584c0944bcb631e21081511a033979e25a974",
+    "sections": [
+      "s69e9ab8cbb6e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-adadb21041cb97a8",
+    "file": "images/00153.jpg",
+    "sha256": "dda17381234bdee72b14b04c8f2a7fac20b5691a8591018081893c486370476b",
+    "sections": [
+      "s787b55719251"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-468d5a269f197df0",
+    "file": "images/00159.jpg",
+    "sha256": "9e68d38c7d35476d97c93411d00d3ca06ddcfcf6e1123f87ab1c7dd42d038564",
+    "sections": [
+      "s4fa86d0fdc42"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-0ca0ff707c4758fd",
+    "file": "images/00165.jpg",
+    "sha256": "02cea192b1a4a51ddc0674660c3c0dfc54e3dafc2e8d5104e33a0959749e82c6",
+    "sections": [
+      "sb73999333a06"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-08acce36e0b64604",
+    "file": "images/00171.jpg",
+    "sha256": "5b5fa4bf73ff4d0c1b233c59e9173fe374812c85903de17c30e2604dbf3b714f",
+    "sections": [
+      "s339eeedc102b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-fd95bcbfa9d647fb",
+    "file": "images/00177.jpg",
+    "sha256": "6132bc86a775ecba305d31144843a3971586a5a30589248817304b0a73589928",
+    "sections": [
+      "s339eeedc102b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-802cec3e1fe8ceb1",
+    "file": "images/00183.jpg",
+    "sha256": "1d8b563a485e01bb54af59fca79c98bebddb181eef4f5b09fa36b7173389264a",
+    "sections": [
+      "sc89d103ebc4b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-da87b8c29778d1e2",
+    "file": "images/00189.jpg",
+    "sha256": "a84ea35e6017820648a8f33e05f8e4439153583639d7bf908841781c425938c5",
+    "sections": [
+      "sc89d103ebc4b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2dcd0956cc5b7b65",
+    "file": "images/00195.jpg",
+    "sha256": "37ca2aedc3385cb21d54292df0dfc3a5dfd83262bbc29cf43a4e3de40b319f20",
+    "sections": [
+      "sfc499e896883"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-dd134e07e593d63c",
+    "file": "images/00201.jpg",
+    "sha256": "fe745644b0f96e1d5ef1dbc6053bc2a881fd4a9a287f69e77e090e60bfee6a9b",
+    "sections": [
+      "s104086d69c6d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-86c99cabe58ea1bd",
+    "file": "images/00207.jpg",
+    "sha256": "54ab022ece6ece206605370aa39221b1c6c6c51e24fb113795ef7a24ae66422b",
+    "sections": [
+      "s104086d69c6d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-6b92a80e832c1ed5",
+    "file": "images/00213.jpg",
+    "sha256": "4dd44a179c6a7cb1e5070a764bbf443f1e032ef007065fbbf71e8895f4bb6475",
+    "sections": [
+      "s104086d69c6d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-92d91385c6b8ef0e",
+    "file": "images/00219.jpg",
+    "sha256": "49f5105ac486b935e21282c81ef8fbaf8aff9a1088e7a6b53d5371ed4d1f872f",
+    "sections": [
+      "s2477ad284c42"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-9a0303e0fc1a56b7",
+    "file": "images/00227.jpg",
+    "sha256": "9b7e6b00dc475d6ca905c348074a66153e011dbbe8e41211661179e83cf0ea41",
+    "sections": [
+      "s2477ad284c42"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ca66349958d809be",
+    "file": "images/00233.jpg",
+    "sha256": "f9d17d5b163aaf06e2566600a31fcac8a388306f60bf1969ea54d06cac324772",
+    "sections": [
+      "s2477ad284c42"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-8a5b9b2135be4d85",
+    "file": "images/00239.jpg",
+    "sha256": "39b564a1cf216dae2631281feb3064388f1fb2b110823cf6ba2089c71d579379",
+    "sections": [
+      "s6a3155c3f0df"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-9d70735b92332401",
+    "file": "images/00245.jpg",
+    "sha256": "7626e4ff3e0b32c26b7358c978c7c3e60f73138baca89db022669f6dd7a1aa93",
+    "sections": [
+      "s08dc21477d2b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d8cdaf28d4e582e4",
+    "file": "images/00251.jpg",
+    "sha256": "d1fe83d89b832c23359d0111318a8bd446288cb18754faae2df84f3aa213dd35",
+    "sections": [
+      "s08dc21477d2b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d0aa8a1a035653ed",
+    "file": "images/00257.jpg",
+    "sha256": "e22abacc9b0a2b4b05dd304001c33a3fa3cffa65e32dd8edee6fb37f8f71cc4d",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2a1f4764d2d9949b",
+    "file": "images/00263.jpg",
+    "sha256": "caa1e6f6c96a07b727fb693e9fda19a1f0b91468f765e8414f268662bdf6b222",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c595082fc0142668",
+    "file": "images/00002.jpg",
+    "sha256": "50830921cf00bcb1585db994d175c62feb4335f537ff0f49aeeb31ebc31001a8",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-11ff5d52f6b76be0",
+    "file": "images/00009.jpg",
+    "sha256": "c197f3bb8f5102444a3b6b1855b06cf0e8c1e54671e5700a6dee9bf0289eb824",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-77e45fa07caf3920",
+    "file": "images/00015.jpg",
+    "sha256": "11445d7d64861c677d4fe06422d203abff9eb50888f0b8f088a7f488d790e5b4",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-b42eddfee8c3ab46",
+    "file": "images/00021.jpg",
+    "sha256": "3bcd81ad23c3cf7b1570b06c621bb8fb598f35d2d4ba0a036c1cc5e0a70bfe34",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2f0f85f4ea5ccd3e",
+    "file": "images/00028.jpg",
+    "sha256": "d59e9b3130e96cdc3a86451162b23625c05d53d07e61df408675f9666ce7e9a6",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-54a7a9b6d7dca117",
+    "file": "images/00035.jpg",
+    "sha256": "f3d1ea9b5a39c297e13e2c5ce286e7d357099778a94555f51788ac0875643b20",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-78d6121774d1590a",
+    "file": "images/00042.jpg",
+    "sha256": "94f9e21c61b8bf02e29fdad17feeb1626a9dbe438672e41220e25cda50cfd075",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-9a5308e21dc13f1b",
+    "file": "images/00049.jpg",
+    "sha256": "0add1e77166f70481e7853c909935e4b39f3390986a6ba10328e510a0503d213",
+    "sections": [
+      "s59201d631073"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-dfd1236f02a5ebf2",
+    "file": "images/00056.jpg",
+    "sha256": "d97e72e26dbfa16a86a0abdf1f4e1d90a4d9a6f00a246610b3b0fa8bce57829c",
+    "sections": [
+      "s47bf4360681c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-69dba8b0a5982c36",
+    "file": "images/00063.jpg",
+    "sha256": "e893e6aa9df2c5e90a7759093c6a7889b5b3a89a2c47dfdc17d875f42c8fd336",
+    "sections": [
+      "s47bf4360681c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1c861e7e18f770f4",
+    "file": "images/00070.jpg",
+    "sha256": "125f02400a2913af11a9730916e5095b2a59f36cd82c6fe1ab1e532f4fbef0cd",
+    "sections": [
+      "s47bf4360681c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-a2455c282a5bfe83",
+    "file": "images/00077.jpg",
+    "sha256": "9c429efeebfb8b0bba87be5f5a56ad4f81c570522fbf275e49e89c46662aa3e1",
+    "sections": [
+      "s47bf4360681c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-6a0cb7e85784a831",
+    "file": "images/00083.jpg",
+    "sha256": "b411bab4eab027532ff95a6dffb2d446d2d718ca13e37f341386eef4096af73f",
+    "sections": [
+      "sa9c08b44d025"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-128dbb5129375958",
+    "file": "images/00089.jpg",
+    "sha256": "b9c63c737a46b92b4694c3b1c38cff70d6fa92fb6190412ebbf2ffbd29ea9b1b",
+    "sections": [
+      "sa9c08b44d025"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4af4c7931ac62ee5",
+    "file": "images/00095.jpg",
+    "sha256": "21624a2ca5969967b55355d09b8cc03bbea9c884d1578e93aecafedf258d9399",
+    "sections": [
+      "sa9c08b44d025"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c6983b08e83a146d",
+    "file": "images/00101.jpg",
+    "sha256": "ff034c56f44722fc5df4caed5a13dc7914f606a1a5d603bdef7403c4c3b9878c",
+    "sections": [
+      "sc504dfc8d61a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1b9d71f7fde55bcc",
+    "file": "images/00107.jpg",
+    "sha256": "59d1ea03463cc364468cb67120822bc3c51a3317f035c3faf503795e5be8e523",
+    "sections": [
+      "sf2f8074e5f66"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-32f0ad63f79a74d7",
+    "file": "images/00113.jpg",
+    "sha256": "072f38d1fa1715815d3865d1463e24b141adf5fa552dd189286ac959829f535b",
+    "sections": [
+      "sf2f8074e5f66"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-59d29369a71acf25",
+    "file": "images/00119.jpg",
+    "sha256": "8b1c24a109a19a4ee745fee5007d401a7fbaab692d70a3b1d67b385b90875911",
+    "sections": [
+      "sf2f8074e5f66"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-64bce26fb8845af2",
+    "file": "images/00125.jpg",
+    "sha256": "bd86a2f02f53e80a68fb50ff17a82a9e5797da7678e31893a96a99b0d65a92d7",
+    "sections": [
+      "sf2f8074e5f66"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e4a83f898b8a8e65",
+    "file": "images/00131.jpg",
+    "sha256": "287e94aa929a76f7b73e43559f158ef0dc7e1468d9c7928c011d6b6c63b9e993",
+    "sections": [
+      "sf2f8074e5f66"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-29dc3da6270b47e3",
+    "file": "images/00137.jpg",
+    "sha256": "f034d047c70295e0c9889365c4c6a6d16447893bdce6a5bd6760c68f10b11150",
+    "sections": [
+      "sf2f8074e5f66"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-68dc0a84ef215abf",
+    "file": "images/00143.jpg",
+    "sha256": "e320865f586d01067023bb7d3e59ea4a3a935f8bc86244a604b29f3333c1b31f",
+    "sections": [
+      "s9784e72bf727"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2309e8fe48dce15a",
+    "file": "images/00149.jpg",
+    "sha256": "6931fba7442da6f6f46ab8900e2a50c17fab7ac63e9c85d999b655d0e815281f",
+    "sections": [
+      "s9784e72bf727"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-06cf14895cdaec85",
+    "file": "images/00155.jpg",
+    "sha256": "9c4c22b3c4fb3706957322e6db6b347cfaeda5f9f1ddeca9964fb229309c0746",
+    "sections": [
+      "s9b62f9a5c476"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-7229465f95299f3a",
+    "file": "images/00161.jpg",
+    "sha256": "41efc9e6a727fa262573ec852cdd8407f7fe12413be8ea27beedb8df0ae4dd82",
+    "sections": [
+      "s9b62f9a5c476"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-57215c155bbd0fba",
+    "file": "images/00167.jpg",
+    "sha256": "346bb3736994ae0bf5619a2c8776f2cf3b3ca61f4959ff0e7b1fc8a985b7badf",
+    "sections": [
+      "s9b62f9a5c476"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-5f07d773fb734410",
+    "file": "images/00173.jpg",
+    "sha256": "463ef8f8d4e541237ded0e1e2b00c1478024a31bdea86af0ba744237c6cf5fdc",
+    "sections": [
+      "se97bcc9cb044"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-8a9250ecc5b02a46",
+    "file": "images/00179.jpg",
+    "sha256": "25db1dfa46edbdcfe64650916de8e8a29b68ba3d0dc7c0c112b91fe312f21c29",
+    "sections": [
+      "s68c67576e38e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-0c7e70b8be839ca2",
+    "file": "images/00185.jpg",
+    "sha256": "b248a1cba8a4daf460ac613a13797855407e7593699f88890fae89c08584efc1",
+    "sections": [
+      "s13a5cbe38b35"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-48a8edde826541dc",
+    "file": "images/00191.jpg",
+    "sha256": "5dafe8fc23a38d1020f5cea14e87f8be2c25d8d217da763360de102d53766728",
+    "sections": [
+      "s9e078af49946"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d3a820b08fd11bb6",
+    "file": "images/00197.jpg",
+    "sha256": "8357a0effd029702dd492b711f6b25fe25a25829f1bbb828e18235005aa74410",
+    "sections": [
+      "s9e078af49946"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-209f85ea51833cd5",
+    "file": "images/00203.jpg",
+    "sha256": "ce5b58de7813a5ae340f7e6a8d5a33d49a31d02585355ec60a09153cc6306eb7",
+    "sections": [
+      "s5ef2191bad0e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2460c8052901020e",
+    "file": "images/00209.jpg",
+    "sha256": "c1c7f61c1af17ee921c1bc94ebc93aa2b0de130cef821fc31c3cc7f714c02a3a",
+    "sections": [
+      "s5ef2191bad0e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d7ff2299b58edaaa",
+    "file": "images/00215.jpg",
+    "sha256": "9fe1f375ff5402b9b8f8f4d1063fb811df2ad02ad57125f67f1000b2e5959ee6",
+    "sections": [
+      "s67c81d868ec4"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-783d81b84b2fe26b",
+    "file": "images/00221.jpg",
+    "sha256": "cea27079ebe7fc686873fa0168728ab04ee179e9bd48cd82940382bbabce7967",
+    "sections": [
+      "s8f93dbdc026f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-5791f5b8da4c15f1",
+    "file": "images/00229.jpg",
+    "sha256": "a00df6362570d0101489224c76e3e5b6897bec41066274ffb5f5f4a378763354",
+    "sections": [
+      "s6f05e735744c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-5d01fcca0f4da175",
+    "file": "images/00235.jpg",
+    "sha256": "e212262ba53f2f457f49017ea21b165b660b6801c1f9d473cc97ebac948e1981",
+    "sections": [
+      "s6f05e735744c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-7644539f01d349f9",
+    "file": "images/00241.jpg",
+    "sha256": "9d88008364136e49420e39e87eb0fa271fc2bc0760de74191acfaaad725311d7",
+    "sections": [
+      "s6f05e735744c"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-9ba99ef32836d983",
+    "file": "images/00247.jpg",
+    "sha256": "ee530df540d18874f0cba3f62f6b8fdf221b730d3eabada62f7732ed419f55e4",
+    "sections": [
+      "s6f05e735744c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e86e883790721faf",
+    "file": "images/00253.jpg",
+    "sha256": "ba5aabab8defb5a36a6e3f435151df97f5f7bcd6287d6e94d2e73c38e36bbb11",
+    "sections": [
+      "s6f05e735744c"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-91772711b9b3ae31",
+    "file": "images/00259.jpg",
+    "sha256": "7f4e7133d1c69af1734bdceab614458c61f630f1bbc7df911bc48f9b9eb0481a",
+    "sections": [
+      "s15734704fcff"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-5391aee8a6d2ede8",
+    "file": "images/00099.jpg",
+    "sha256": "89eea6c4a66b3144e37d128999ea32d93b3c8fddb55861eb9f5cde8a7f206b74",
+    "sections": [
+      "sd8b3c5cd6f45"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c85cf21cfdb2a5a7",
+    "file": "images/00033.jpg",
+    "sha256": "c50f4806de2dec9d0a93d1e605ac3515df117c2a86d7854c9ca5251fa7cf4f66",
+    "sections": [
+      "sd8b3c5cd6f45"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-47ad95fb03bd872a",
+    "file": "images/00105.jpg",
+    "sha256": "a1b9f58ed0dc77432f5e7a563ca258f4202c4ff5266e1c35f6dcbaec165bf1a9",
+    "sections": [
+      "s40bc456f2240"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-b36ecad7ee30abda",
+    "file": "images/00026.jpg",
+    "sha256": "c361b016e7af9c7503cc0dec47cbf9c71ff6bac39c5029cee713382da92c19c2",
+    "sections": [
+      "s34303dac1eea"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2b0c5d9158364c54",
+    "file": "images/00004.jpg",
+    "sha256": "8eca36a1348ef1416e4439d5af72f984218534e78319940f8f81335cf6b434bf",
+    "sections": [
+      "sb8ec762d26dc"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-7b2e5e44c69d92b6",
+    "file": "images/00007.jpg",
+    "sha256": "fce03a654a22dc9fac2abe3e972556e878d639304a4dfde6e20da16047ae542e",
+    "sections": [
+      "sb8ec762d26dc"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f5a895b664bcecd9",
+    "file": "images/00011.jpg",
+    "sha256": "1ea3feff96a6c850146fb635421adad05c07792890bb17996d4f37ea30cef53d",
+    "sections": [
+      "s6d863b22a122"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4172e1e5b6e4a1b2",
+    "file": "images/00019.jpg",
+    "sha256": "6449567851987a2c3444cd3a4e959b2a00c712903cfe5483dcc60eeb7d17278e",
+    "sections": [
+      "s6d863b22a122"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-de0069c95ac4d85d",
+    "file": "images/00058.jpg",
+    "sha256": "d8f8f3362ba6fc387a4841c38c593401503587183603bbf11e0690abf796e244",
+    "sections": [
+      "s82cca3cd6f9a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c96cf23d79b26884",
+    "file": "images/00065.jpg",
+    "sha256": "1c3a03e1a7a7b9221731351a282a5576353f13b055ca5e7e230bf69e6619c1db",
+    "sections": [
+      "s82cca3cd6f9a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3caa9c355c42124a",
+    "file": "images/00072.jpg",
+    "sha256": "75e3d09e2c048036ea7bd800c6dcff28252cc6b32e8e13172c076b87358f3f42",
+    "sections": [
+      "s82cca3cd6f9a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-341da97455053783",
+    "file": "images/00079.jpg",
+    "sha256": "dba6480d9f1f7135a61ea628d06d36e6a0461c6e30c84b1c9706842ee46c9c94",
+    "sections": [
+      "s88821522f174"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-b31abd9ca6e26af3",
+    "file": "images/00085.jpg",
+    "sha256": "a24136f666ae1118a33711cd36f63f24b0b5aa20bbea47eeccc8455a3f466342",
+    "sections": [
+      "s88821522f174"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-363f831452ced7f5",
+    "file": "images/00091.jpg",
+    "sha256": "ee8d285fef557a61beebd4794f899ceb28cd28eebee41a478877e31e6575e4d5",
+    "sections": [
+      "s88821522f174"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-304c90f4d806d931",
+    "file": "images/00097.jpg",
+    "sha256": "c88f0c18d5f3b48bc749e9254141b6c86534f9201008e71df8ce3ff640af406d",
+    "sections": [
+      "s88821522f174"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-27c4dfe80f3b5138",
+    "file": "images/00103.jpg",
+    "sha256": "d814ceddb51c2cd5f2d91a3d383820fef8668aac9a65a956c194e4a58626cb19",
+    "sections": [
+      "s1ead1e9c3c26"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-7e16867cb20c6d27",
+    "file": "images/00109.jpg",
+    "sha256": "c18bb82bbba59ccd7f80003b5a3b2f6ddb52bd90322a5525d6db81d8570c7f9b",
+    "sections": [
+      "s4d224bb678c7"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e58a2b1577f27045",
+    "file": "images/00115.jpg",
+    "sha256": "dae44d6bd2cdc2b60261965f116e581e2d2e2820fd91a3ded8963e98e1d565d6",
+    "sections": [
+      "s6c75f88ef9b4"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f42ba3a7751e90ab",
+    "file": "images/00121.jpg",
+    "sha256": "79858694aac86be99fb5f8d3ceaff5cd7a443ae8cb22c4f110e13ee07da326d3",
+    "sections": [
+      "sea039255378e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1ea800fdfbd51081",
+    "file": "images/00127.jpg",
+    "sha256": "82a4c06e6735e9c91d9f7ff95f9490addce1028c2278fca12b8f0f666ac180ec",
+    "sections": [
+      "sea039255378e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4bd45d8c44c19797",
+    "file": "images/00133.jpg",
+    "sha256": "917c12edba104ff865ea2280e39322eca395a0cb9b141964a3bc51f6c8a8ab04",
+    "sections": [
+      "sea039255378e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3fccb602827f9bf3",
+    "file": "images/00139.jpg",
+    "sha256": "00a27c614bac01ad6dcb4dd19dad95b764b3dd2b5e324745fd4f32ba016d2f5b",
+    "sections": [
+      "s8c276ecc4871"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e601720d4a14635c",
+    "file": "images/00145.jpg",
+    "sha256": "3c51a55e6457f6c0b4f531eaa7586a80d228d203fa09a6db1538dd9703c28683",
+    "sections": [
+      "s5d098ed2d541"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d2f8445b1dd57a35",
+    "file": "images/00151.jpg",
+    "sha256": "3099de997e442ebaf88e503da959a6ef647a3cd933f8e69eecbbcd7526a795e0",
+    "sections": [
+      "s5d098ed2d541"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-752a1328eeb44fcd",
+    "file": "images/00157.jpg",
+    "sha256": "1d56b99114c821dd774e1b73384ec2a2ee426bed578c58f773098dd926aeec5e",
+    "sections": [
+      "s5d098ed2d541"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-bb9d185b83e67445",
+    "file": "images/00163.jpg",
+    "sha256": "cb98a55238799e98ce7f1b15fd6f0ba196abcaa5db012d3113e59f0271e135b2",
+    "sections": [
+      "s5d098ed2d541"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c9b6897f516764bc",
+    "file": "images/00169.jpg",
+    "sha256": "cebd1f583dc9ed44450070df5136304a8b7798e9a4c364f2048c12506ffec157",
+    "sections": [
+      "s53eace763aa9"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-83e532ca2f01d860",
+    "file": "images/00175.jpg",
+    "sha256": "f0f2ee6edeb1ff6340700bd08873ade0d3c94972e373126e6071424b7b308506",
+    "sections": [
+      "s53eace763aa9"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d66593fa28686bc4",
+    "file": "images/00181.jpg",
+    "sha256": "9caa59430e52e293314cdccf92d0cc5566d65fb7d87d11b6ec7d0a85f4d03ddb",
+    "sections": [
+      "s8825ee1fdbde"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d2d6f913552f5a21",
+    "file": "images/00187.jpg",
+    "sha256": "b7e5fc62b85476415e3228fa72f2e8660edec27794865c7b1033a5fd6e93bc3d",
+    "sections": [
+      "s8825ee1fdbde"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-018d1b23c30dd91f",
+    "file": "images/00193.jpg",
+    "sha256": "2c31c5d291cb1fb3425db88e2971eb056b983015d648665a1a590db42dcbe861",
+    "sections": [
+      "s1290d7a3a928"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-0c63063eb2090a1c",
+    "file": "images/00199.jpg",
+    "sha256": "3554e2c2d73bacf6fc6f54ebb3ebed06e7a2bd979565f913a1a8bf8dcb5999e3",
+    "sections": [
+      "s30376a38662c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-318f56a47a740ace",
+    "file": "images/00205.jpg",
+    "sha256": "0a2706dbfb4b1455ea34f39a8973d7f794aebb4ddf772a29bf5ec50f61c51c90",
+    "sections": [
+      "se6d818e5127d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-57087815ae9a6650",
+    "file": "images/00211.jpg",
+    "sha256": "2a6b166541c67ed8f140851d352b11d775fc378e73b36d393337a8746213c772",
+    "sections": [
+      "s576dce3d9e03"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-0459dde4cad51dcc",
+    "file": "images/00217.jpg",
+    "sha256": "8c015f99cf7a70375f642a2e76a20d09691438cb9b173a25f4e84f1abe030adc",
+    "sections": [
+      "s576dce3d9e03"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f2b111f83b9946b5",
+    "file": "images/00225.jpg",
+    "sha256": "6bae3e1fbc3949ad85c0310046e8b99f00bb95cafed1f289116d2c6a1816b78f",
+    "sections": [
+      "s576dce3d9e03"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f56a049a655caada",
+    "file": "images/00231.jpg",
+    "sha256": "7659655b412005fdfc6fe0a7e167079f7eb464501f10bb132a3d1e72644fbf57",
+    "sections": [
+      "s202969700cd9"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-a415e65c7d086d19",
+    "file": "images/00237.jpg",
+    "sha256": "acc6a678f6dde7ed79a4cd1ecebc723c666d5833a82e766c4575f99876cc5db6",
+    "sections": [
+      "seb6750e9a4d0"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-60d76b5339ed390e",
+    "file": "images/00243.jpg",
+    "sha256": "b34c8855119a4dae1b084d931fdabfbef986be34c7ff73161be99876be62b2ba",
+    "sections": [
+      "seb6750e9a4d0"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-67e2f101e3ad192c",
+    "file": "images/00249.jpg",
+    "sha256": "56f69aa30f9fd3f7f5ca4a19fe99f9a9b14566c8b9722742ea5eb6f29aafe53f",
+    "sections": [
+      "seb6750e9a4d0"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-b4b1fc9a8a793b2a",
+    "file": "images/00255.jpg",
+    "sha256": "b6db7fb76079050346ba95f0b54eb76e4111968e085084d753336064f6726b68",
+    "sections": [
+      "s37495103cf0c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-085df69fda196451",
+    "file": "images/00261.jpg",
+    "sha256": "6c605954d0b74f9ed8259cb03bda06274af1db96d36ff7bd44e912f3cfd1adac",
+    "sections": [
+      "s37495103cf0c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-cd9d84ea1933fb90",
+    "file": "images/00001.jpg",
+    "sha256": "8e9b757de0426bfd5a9dcb4932dd96055fcfe0fb924adda941172407a5950153",
+    "sections": [
+      "s37495103cf0c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d4fd0c09c566955b",
+    "file": "images/00006.jpg",
+    "sha256": "b94d9555c8dcf1f90757369cb1e7da262993287d8b32fd136cec8ad01dce68bd",
+    "sections": [
+      "s485869aa6c7f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-34ab92fa8d738fe5",
+    "file": "images/00013.jpg",
+    "sha256": "5a8b2228cd6568801d96db5383755855098e8357d5c289e90c4d238d97524833",
+    "sections": [
+      "s485869aa6c7f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f4d98ed1da118a04",
+    "file": "images/00018.jpg",
+    "sha256": "dc14a81346c42778aff04c0c7d7f7befbf0030dfd6ab09b794918b718024dd5d",
+    "sections": [
+      "s485869aa6c7f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4cdbc6637003189e",
+    "file": "images/00025.jpg",
+    "sha256": "1433560622793c001c27a6a80843ff00b955db8188cb9e153d6391d5492eea84",
+    "sections": [
+      "s485869aa6c7f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-37f265072c75ed6b",
+    "file": "images/00032.jpg",
+    "sha256": "aaef9b1bd5abd41b0c1778c42d1de48dd4cb3d55f0310b18c51ca1bb58ad3fb4",
+    "sections": [
+      "s485869aa6c7f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-361ba9287d049530",
+    "file": "images/00039.jpg",
+    "sha256": "797aa8f259376ee203e1d83ae24b601c0e6b7a119ace468a1c33def9de3ecac6",
+    "sections": [
+      "s485869aa6c7f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-a49dff938ba91709",
+    "file": "images/00046.jpg",
+    "sha256": "74bde370281b017395d2453f114fc9f76060bd77832ba7489dd422c246689c47",
+    "sections": [
+      "s485869aa6c7f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-00047d3774516b60",
+    "file": "images/00053.jpg",
+    "sha256": "f9424c7cbfdec3d1e9398ee7cb5aba56473fda04fbb7bc67b8e13787d41ec42a",
+    "sections": [
+      "s9ad8c3e7db9a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-0c01dfa83441fa44",
+    "file": "images/00060.jpg",
+    "sha256": "01efe528173c52ddae757d0ba70e662d3e30248ea568058b47327c1a1f0ded55",
+    "sections": [
+      "s5b552f7d757b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e3a80d53be130d10",
+    "file": "images/00067.jpg",
+    "sha256": "a4e75cfb695273b7acda8ef8286f2995afc25374dafb4c48b22525373864f9fe",
+    "sections": [
+      "sd0b64856cc0e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1377a61a7df12353",
+    "file": "images/00074.jpg",
+    "sha256": "89ff5d04b5dbab73d988636ccf8b8c5325396687b7facd774607531892813cfd",
+    "sections": [
+      "sf7005697bae5"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4d668ae820b3610e",
+    "file": "images/00080.jpg",
+    "sha256": "411d09e3565aeeadfd3f3d7c0b54e089f1a38ff549f536cef28e78779ad6b59b",
+    "sections": [
+      "sf7005697bae5"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f67cf9b6c4bf4ad6",
+    "file": "images/00086.jpg",
+    "sha256": "551581ffc25bc7ca933e6de1a39b36b56f38208a065136d0b6b1fbab0c2eb66e",
+    "sections": [
+      "s7e202ebd4bda"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-6db729a0236dc708",
+    "file": "images/00092.jpg",
+    "sha256": "7a45d49e496b9daf60697815cd8db453744078a5b43c87babd480c555982d05e",
+    "sections": [
+      "s7e202ebd4bda"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-8edd1016eabdfad7",
+    "file": "images/00098.jpg",
+    "sha256": "ca54ca6ddaed3a639e5ff0d94c4784030137a7a33a8f646e9c9b5c7e507579ec",
+    "sections": [
+      "s1bf491d2c7bd"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-5bf94d3093fdbb31",
+    "file": "images/00104.jpg",
+    "sha256": "b2838365971e868e11f8dc7f19da9ff9dd32d7c8af91cce020497339f471e59e",
+    "sections": [
+      "sf3521910957b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f5b9953f01c94169",
+    "file": "images/00110.jpg",
+    "sha256": "aacb6e72cdd48a1603ec6a369da677b57776f1932db5284156e01e988325444b",
+    "sections": [
+      "s1071cf820aba"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-9b74b531135e81a7",
+    "file": "images/00116.jpg",
+    "sha256": "bb4d8efdf95f2e7e67498a1c2502729a40abd8e9125ea9989ae742b1e98a064b",
+    "sections": [
+      "sf61708d3466e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-9d752a88af807286",
+    "file": "images/00122.jpg",
+    "sha256": "2f927e90ed246ea4bf156599036ea7bc0921511a4220d4b1f01331b0833721ea",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ba25c42799b18503",
+    "file": "images/00128.jpg",
+    "sha256": "28feb0fe77620005ec9a46c89f5158e130028a0b054f7f3bdc6a228cd986fc87",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-12cc3f625de467b5",
+    "file": "images/00134.jpg",
+    "sha256": "8294ffbf325d993aa818ceb75c8c29e3408979be6d29f688af71e61501857ad4",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e33408a54d1a25a9",
+    "file": "images/00140.jpg",
+    "sha256": "e8c0dafb4c40d2d88c4bc263ea93eeeaa0ca30036828c76582923f1ed58f0fa5",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-aad826fa54de1a24",
+    "file": "images/00146.jpg",
+    "sha256": "935791dd830534560eb78ff2241e6d8c4cb29649235ecf651b2d1255b29b0e26",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3d62d0fb7efae336",
+    "file": "images/00152.jpg",
+    "sha256": "15e7d36223bcc0453d9004f5daabe14429435ccd8dd164898c3792f36de223ad",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-cb9f2f73ec943cf3",
+    "file": "images/00158.jpg",
+    "sha256": "ff504e3a00cbe8ee49b4bf5a2d64754afe7e6e06fde80b8f0a45a9b2e33e9d9c",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ae3d9eeca1d3cbc4",
+    "file": "images/00164.jpg",
+    "sha256": "7e4aa4fcaf0a748112bd984da7b825f6c79e80611509c318c9cf66fb5db7d8d5",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-78e2ec40ecb78a26",
+    "file": "images/00170.jpg",
+    "sha256": "5902752a5bc324f81f9c41ba8e1202f14178cddbfdabec83ccd79d6804911148",
+    "sections": [
+      "s72e5c82f422e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ca7e35bd7d8ad9e3",
+    "file": "images/00176.jpg",
+    "sha256": "23421406e6ffa2683c70d1b5b919d167fc46907ba68c86875a71b25bda0fb0bf",
+    "sections": [
+      "s91e12441345f"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-740ca8865f5891c6",
+    "file": "images/00182.jpg",
+    "sha256": "12b9da3faaf148402de27c1e2def788bb44f01d07b232b10bcd517ee9285f259",
+    "sections": [
+      "sfde4e132dc47"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d05f4725d9d8f064",
+    "file": "images/00188.jpg",
+    "sha256": "25a357076759f8a60f0bd746dd4cdfacc8bd8e447fa6dfc22b1556f9981fdbaa",
+    "sections": [
+      "sf08ddac0b9d9"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d9a43e4937cef9fb",
+    "file": "images/00194.jpg",
+    "sha256": "3234776e5121842a1d93ca9fcf53e421242ec8cab025086635411f54a08a3f35",
+    "sections": [
+      "scbbed9ecb638"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-36cd28a7936ff819",
+    "file": "images/00200.jpg",
+    "sha256": "629ccbd88f11935254621d6d58ea7a38294dc083fee30eba0056fbf6e2ce9a39",
+    "sections": [
+      "s6bf0850c4930"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-de8ab7fb0baa1c59",
+    "file": "images/00206.jpg",
+    "sha256": "cd6b8ef7b13ff7a768d736a7eec44c607240aeb978a86608d6c893e088d70e2e",
+    "sections": [
+      "s29c0240b9e88"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-893d767970331f92",
+    "file": "images/00212.jpg",
+    "sha256": "5cc46d08217a1e49dd15a2e3de215d9e669a2ce9a11a3b72e30843f23ea0e250",
+    "sections": [
+      "s43391eafaa34"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1d0cca9775425587",
+    "file": "images/00218.jpg",
+    "sha256": "95b2452bb5ecd0dd3a35ffbc72b98a73e442d591d8bc4a4949b479e5fbed18a4",
+    "sections": [
+      "sbedf18ba0086"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-0c3053898f2e0ab0",
+    "file": "images/00226.jpg",
+    "sha256": "d7801370f351b9dad840303176dc2ab97a8f54dce0bb8282e3c7490cf7285ec8",
+    "sections": [
+      "sbedf18ba0086"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-84cb2fab7251e601",
+    "file": "images/00232.jpg",
+    "sha256": "9416854e3ba6caea5578bca6989038bc3de1fabf631ed11fa8e83beabc007bd7",
+    "sections": [
+      "sbedf18ba0086"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3334381f0438975f",
+    "file": "images/00238.jpg",
+    "sha256": "08dbb8d76aa4a2f5082b9d69a18910d604d91c9b664312248af033aba4e31ca5",
+    "sections": [
+      "sbedf18ba0086"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3fb6fbd4753e2284",
+    "file": "images/00244.jpg",
+    "sha256": "6ac24345c6d3dce06f7a802db1dc8ade4c96362e13239f14bd7f5f63bb8226e2",
+    "sections": [
+      "sbedf18ba0086"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ab33ab41a3f120d1",
+    "file": "images/00250.jpg",
+    "sha256": "2e684629b0aabb97fc236af2227f166e57f74efd37903e4ff24e29e8ab476a8e",
+    "sections": [
+      "se42b1a64051a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-56c4e45d8c7a4ff7",
+    "file": "images/00256.jpg",
+    "sha256": "28cb2c9dcb8576f6b50bf09b503ce1ff5bd85114602ea5d329c1500fca5217e5",
+    "sections": [
+      "sb0d9dfa1494d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-845785539afbe8de",
+    "file": "images/00262.jpg",
+    "sha256": "27dd096901b3436d222831822a6c3221318415a3598423301003e5f8aaec64b3",
+    "sections": [
+      "s8b230c7e416d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-5d494504fb58354d",
+    "file": "images/00051.jpg",
+    "sha256": "2c8199a7a370c7123be4789c886ca7f1cabcec5f22344cd6f4878b2a93a63e0f",
+    "sections": [
+      "sc903ea46f9c4"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d563b20226a5c7a8",
+    "file": "images/00005.jpg",
+    "sha256": "106d496166b5f21a2d7ff06c82dc381e894dfad9ca321207131f35057eec9429",
+    "sections": [
+      "sc903ea46f9c4"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-cfa17d0a4de45d73",
+    "file": "images/00037.jpg",
+    "sha256": "9804a901cb829fdd6e8ccf7d64dfe2713e0b0249b50b1f6174d70e136953f066",
+    "sections": [
+      "s6011f0f7b38d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-32bde8966242975c",
+    "file": "images/00044.jpg",
+    "sha256": "d008c0887216b8a58468b26164a4fd4693440fe127480c420765adf7b982728c",
+    "sections": [
+      "s584c284986f0"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1f38af69d9e62257",
+    "file": "images/00012.jpg",
+    "sha256": "112b07be91f857c7cdb057e8e55d8421007248ff9e17dd866fcdc2ebe1e7360b",
+    "sections": [
+      "s584c284986f0"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-a23b8138f43cd2f0",
+    "file": "images/00017.jpg",
+    "sha256": "b0fbc3238d2329042c64cebffd30e9017bc70a8792fbfef3028edc4f9954a2e0",
+    "sections": [
+      "s584c284986f0"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-91b58269c2a9bb4e",
+    "file": "images/00023.jpg",
+    "sha256": "2af416ea16cf4a0b609b249fc14b5e2bce4eb44b86bb5d1762eddcd3c33723ab",
+    "sections": [
+      "sd3d5f2e20a29"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-b05c4e6e7ae174c1",
+    "file": "images/00030.jpg",
+    "sha256": "c0ec52e3fb72bb843abff809dec0c1106318ce35649e016925ae9adc50a71ad1",
+    "sections": [
+      "sd3d5f2e20a29"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-75e60bc81ddf6b3a",
+    "file": "images/00062.jpg",
+    "sha256": "dcd5d84aad14af7e3e5fd34fc3a09e7ee955f61ae7303239cdf80ddc3da325e0",
+    "sections": [
+      "sd3d5f2e20a29"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-512445c6806c0c04",
+    "file": "images/00069.jpg",
+    "sha256": "a8748170eb3dd14203c8a673154353a7c11c6cf6c3329684f73637458bab1143",
+    "sections": [
+      "s9b5ead852cc5"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e5af993e771bbaa9",
+    "file": "images/00076.jpg",
+    "sha256": "8095c0072f0f123b73ad0506711344dc2b71f4920c25c048d73c7d24f4907518",
+    "sections": [
+      "s9b5ead852cc5"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d9e92bb72dee4156",
+    "file": "images/00082.jpg",
+    "sha256": "0535d5fc5e6eb36a89feaf0a9c83c1e35c78d6d957881e60838aaaad80b25ad0",
+    "sections": [
+      "s78d9bcf46909"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-eb13fc6192838e77",
+    "file": "images/00088.jpg",
+    "sha256": "3f5cecc37c16326bb3c88b177d247b71286d52b61acdead5b891cc853ce962e2",
+    "sections": [
+      "sbd88392b9f0d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-771c63d6609b8d47",
+    "file": "images/00094.jpg",
+    "sha256": "936cb5cfab3c5c63b78c6ea20c23c7ab903a51024b0fbfd489b123e6e67b0161",
+    "sections": [
+      "sbd88392b9f0d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d7a4356a26978852",
+    "file": "images/00100.jpg",
+    "sha256": "b2459e7a3b173d60c6ea3d4cafb658e4a5de60902168edeee43af2ea28274236",
+    "sections": [
+      "s6ced5a3b8958"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-b843d8da90c1093e",
+    "file": "images/00106.jpg",
+    "sha256": "ddf5b24ad3dab9ef15afba301d6329dc5a885abf4f8a1aa956d4fe9af3ad18b6",
+    "sections": [
+      "s6ced5a3b8958"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d0b0d8e7587c4a8c",
+    "file": "images/00112.jpg",
+    "sha256": "0b1b3cb91dc40332f59723f61fe89c45b86c288429eedace396a14edaeed7880",
+    "sections": [
+      "s64a4531b66f1"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-0f204a5991f4fac7",
+    "file": "images/00118.jpg",
+    "sha256": "d7d3bbc2b424e7c350ed485547d4329b205a3e5a5828e2f3627cbcc40dbfa205",
+    "sections": [
+      "s8d0250449d39"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-a06e3ca5db5d9f0d",
+    "file": "images/00124.jpg",
+    "sha256": "b93e77a0519a994146926460d8361a48630c6af75c6720098b73a2ece1cbfc71",
+    "sections": [
+      "s11d693dd5700"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-70ba9b791d75d1cd",
+    "file": "images/00130.jpg",
+    "sha256": "3fadac9f8dde2808e55beb04e1755433fb93743f073717cda1b4cdc2cb79d9fd",
+    "sections": [
+      "s688e40d02786"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-0dac72c43b370460",
+    "file": "images/00136.jpg",
+    "sha256": "cf609cf4768df30d1ee0d1cd88b513dec1cea402b72e1311195572e848afdae0",
+    "sections": [
+      "s688e40d02786"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d31de270f758e056",
+    "file": "images/00142.jpg",
+    "sha256": "d15473dc3330601f1d0775be55a975e342e82728a253c307e0fda47e96321ba8",
+    "sections": [
+      "s688e40d02786"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1f51b129995076b7",
+    "file": "images/00148.jpg",
+    "sha256": "ef966306cfb1848856c404f15ad68e9265c6f6593a9bc4adc0a40d7223b580e7",
+    "sections": [
+      "s688e40d02786"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-51c657cd9fc6cb1f",
+    "file": "images/00154.jpg",
+    "sha256": "b723d8c827dcef7fa55ebaf315a261239130b436ceeb34388cae45e3ebbff983",
+    "sections": [
+      "sc70adf1e6516"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-83767260892ce1ee",
+    "file": "images/00160.jpg",
+    "sha256": "c13b2fc4edbecd33130f333f00a81d8d979bfdf51a105b5b18747c8165bc14cd",
+    "sections": [
+      "sc70adf1e6516"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-25b0efcac4096dca",
+    "file": "images/00166.jpg",
+    "sha256": "8e2a9195b5ed64b2371dff4ecd5ceddabd683b42b2be29b04d2b8b01f0995e9f",
+    "sections": [
+      "sc70adf1e6516"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-54043d6d196ca862",
+    "file": "images/00172.jpg",
+    "sha256": "3be3f8fbda92809f1996cdf41796b841ed3a2444d1e75b93cc045f8ed1e0a178",
+    "sections": [
+      "saac8c2c677c5"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-59832afc95f153f2",
+    "file": "images/00178.jpg",
+    "sha256": "88a7ac3c47ecbecac81aed0473333415ee273b26f9e372860fc0783f03f94ebe",
+    "sections": [
+      "saac8c2c677c5"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-fd0e88934dd99520",
+    "file": "images/00184.jpg",
+    "sha256": "7efdb087f9ba2220e8d9c4a06b51f9cb59fe25aa8c93c5d98c88a1fa90ef32a9",
+    "sections": [
+      "s241517cff887"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2552fa90bcd4f7d9",
+    "file": "images/00190.jpg",
+    "sha256": "c2a1b8e08b95ced1b4ec95c0eb81ae2c7256d3bbc2fba435b70b63abc129ca9f",
+    "sections": [
+      "s34ed3b093064"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-b6cba5a71c644e7c",
+    "file": "images/00196.jpg",
+    "sha256": "b9d6724acfa47892c99fda121a0662574cdcdcf8b04e6f83da1fa08052342a77",
+    "sections": [
+      "s44f36d429203"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-7ebdf073a09e8c3d",
+    "file": "images/00202.jpg",
+    "sha256": "fef7bc38d800553dc7cb1a4c53f8c23111858fecdacd6f502a4157ea6720e37f",
+    "sections": [
+      "sdd2cdb977379"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-7a49c88705e4197b",
+    "file": "images/00208.jpg",
+    "sha256": "9732190e382f61ea0ec99ecb36c37561db1f6377b107d43c3155451619344dd6",
+    "sections": [
+      "s7bfa7a779b73"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c6844466913012ef",
+    "file": "images/00214.jpg",
+    "sha256": "fb2d5a28a8a0343c9b4342bf81b652a8c65cfddb0e776b414d9caced4b17b056",
+    "sections": [
+      "s7bfa7a779b73"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-279ac3f28023e489",
+    "file": "images/00220.jpg",
+    "sha256": "ff63ef11953ad3a7775cd87985c87de5d43ae74cc4a1e2798ed250cb86b3bde6",
+    "sections": [
+      "s7ff405e5974a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-59374d7eddacdb6f",
+    "file": "images/00228.jpg",
+    "sha256": "d40f047c8d5588fd732a1ada43f8755a2dac66f7cd6d4a5bf409cd00535b0aa0",
+    "sections": [
+      "s7ff405e5974a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-689816ba5f2c0e3d",
+    "file": "images/00234.jpg",
+    "sha256": "f021fb0d5483360f69a97f24c9ce7ebebabcf93332f86badc881a758f4eed369",
+    "sections": [
+      "s7ff405e5974a"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-33c282634267b6b5",
+    "file": "images/00240.jpg",
+    "sha256": "1ee7ce474c2be33aa550a3b3ca1a809ca83430970fb74ae84babeee7fdbd86f4",
+    "sections": [
+      "sd9ab5ba4a0c3"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-1fbbbbaa9463f90b",
+    "file": "images/00246.jpg",
+    "sha256": "0cadc575eec081ad2b87a4d7d58fa4f78577ce17a8d21030db6b5faca227eb2b",
+    "sections": [
+      "se146d375b840"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-cbd88d4597a3b52d",
+    "file": "images/00252.jpg",
+    "sha256": "4a2922d7ece434da390bfe5394015f6fa934f58ab6e4a5e0b63a474de63a321e",
+    "sections": [
+      "sb6f43cdda54e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-13b8ecd192cd257a",
+    "file": "images/00258.jpg",
+    "sha256": "acc12e53e435a65389b3b64afc47470ad7127f9ded19c1ab422c4e139897f03f",
+    "sections": [
+      "sb6f43cdda54e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-f6491acad904dde6",
+    "file": "images/00264.jpg",
+    "sha256": "601bd5e1040171cfba8edba270d475ee2eb4612a68702b17efb6b91338e5bb3d",
+    "sections": [
+      "s7ca82c96fdf7"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e469addfe0c3b8ae",
+    "file": "images/00003.jpg",
+    "sha256": "50e8e118c856806c1274d4edf48f6d865d8f41e15fc6a0dc1ac1225ef472486e",
+    "sections": [
+      "s44ec4a0504f3"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-d39361e7143b4cde",
+    "file": "images/00010.jpg",
+    "sha256": "d17e01c3fd093fcd17557120b462f25983296ca8b1b32a9891980eb0b5750f9e",
+    "sections": [
+      "s7f35972ece3e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-cebd03c3e3605a45",
+    "file": "images/00016.jpg",
+    "sha256": "4d63df6e3f22d424faa76d9e031f55cc3acd7c68a5778e921a247e6a989fffec",
+    "sections": [
+      "sa41998e1a4eb"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1546c5841719e7f3",
+    "file": "images/00022.jpg",
+    "sha256": "3a1144fc07075a55a0ff9295f13f1e1789955a3f7011a6e540e1735829b607c3",
+    "sections": [
+      "s26c67d9cac54"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-630db920ec624670",
+    "file": "images/00029.jpg",
+    "sha256": "0e45bcc907a69e0489b856648602c1d7eeb2c8794f33eded73e968da8cc5812a",
+    "sections": [
+      "s26c67d9cac54"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-99aa1e29c6f588fd",
+    "file": "images/00036.jpg",
+    "sha256": "c5a6945140a2261282f31f57f65d178a510f3414455ee65c1b1e4c8f4b9207b9",
+    "sections": [
+      "scd9f1f3ecfac"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-0fe864873a6e5bbf",
+    "file": "images/00043.jpg",
+    "sha256": "f2b04e8f42f4f332c96166b15d77250ce5aa34279aa0ccc24752466db14d0958",
+    "sections": [
+      "s8c4651ee1345"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-be3f38d09ccf5a74",
+    "file": "images/00050.jpg",
+    "sha256": "7f09d52b0aeec59a39869e37708fb8ddfb69c9d442415ec6fd1a5181ca8cc0ff",
+    "sections": [
+      "s37fe8e9dc8fb"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ed1a13e1f2ff2375",
+    "file": "images/00057.jpg",
+    "sha256": "305e4b091288fc4d4d88208272dbf50c1faa24bb9f88b32f880e999840692702",
+    "sections": [
+      "s0323db3d1cf6"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4b7558cc7e085830",
+    "file": "images/00064.jpg",
+    "sha256": "d681d7fd2ef3964ada70bce798dbb71570a37c22bba28bdab1ae0333cc70767b",
+    "sections": [
+      "sfcfc2b204de7"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f2adf2c6f09d6b91",
+    "file": "images/00071.jpg",
+    "sha256": "d1da50694a06715704f899d40368cadd4d27023dbdebe7beb1ebf6d8b54ee5dc",
+    "sections": [
+      "s38a28b60a3b5"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-4f8451fdcbb578b9",
+    "file": "images/00078.jpg",
+    "sha256": "0a462b789307aa988f221c36da08aed2b174c7d96c437e911bcce1b910948895",
+    "sections": [
+      "sf7be40e30b57"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-cc345c97670823a5",
+    "file": "images/00084.jpg",
+    "sha256": "0e04fb2ef29f716721873cad9ebdfef76a64b483b4acee21aa59943e4396598a",
+    "sections": [
+      "s77f50113c1cf"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-56bd36fad6077290",
+    "file": "images/00090.jpg",
+    "sha256": "9399aec71132548045b2ed1f415ea3cc36207cbde534d5638df2fce04ec407ca",
+    "sections": [
+      "s63439876d651"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ddceb41325e89a6f",
+    "file": "images/00096.jpg",
+    "sha256": "a36bfbe18272ac9d61876c372a7f21eea1ca090a1eebe6ef4c4ccf7172b0647b",
+    "sections": [
+      "sd920d04cf2fe"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-6e8ebe22b3659dd4",
+    "file": "images/00102.jpg",
+    "sha256": "f1c703ee7c88cb42fdb672ee9c1cfce03066c423c7ead1d7de2a5f8cdeb5fccf",
+    "sections": [
+      "sd920d04cf2fe"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-f9cf9039a3fce090",
+    "file": "images/00108.jpg",
+    "sha256": "09818af406bf88d72e2e00f26a9adc4f3ede4983d9d80cfbea20dc73b55caab3",
+    "sections": [
+      "s2161f8253fda"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-6a177051b48d1d51",
+    "file": "images/00114.jpg",
+    "sha256": "41bbc2430038d13001487099de41b3bfaffd816eebbdfc99f376c3ce48f34ba6",
+    "sections": [
+      "sbb6f7aadc769"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1ba78efde37b511c",
+    "file": "images/00120.jpg",
+    "sha256": "5b4334625e15c1e4789c4af60dd2b137e77dd199667ab3527280f1e03830e12d",
+    "sections": [
+      "s85ea6c2a47cd"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c1fa2fd67825cfa0",
+    "file": "images/00126.jpg",
+    "sha256": "18ebceb5e825a0a57721fb9d21d6774f80181ac89cc4b4783fee3e3ddfa61209",
+    "sections": [
+      "s53294fb56aa6"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3de235a0f201e111",
+    "file": "images/00132.jpg",
+    "sha256": "da33e75d7983b768775ed2abf1fcd2c8f0f9f16dcfbcd9e32040324f0791682e",
+    "sections": [
+      "se64b24fe7df2"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-351abde64f101f17",
+    "file": "images/00138.jpg",
+    "sha256": "e3bbb1845232874856965f178208128dcd5d0fdc9f360d9efc228e08160d4f93",
+    "sections": [
+      "sfd391447bb04"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-cdca7de0c8ee76e7",
+    "file": "images/00144.jpg",
+    "sha256": "37c59fb899ba41398a1852de1b264b47ea89e8df730f7761532c2a601472d197",
+    "sections": [
+      "s83a3a78f9e53"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-24b54eb8074e7aae",
+    "file": "images/00150.jpg",
+    "sha256": "7631248cd941dbec9ee9ffea5d2a1270573bf4a02e31cd17502a08bacf56c81f",
+    "sections": [
+      "s370e02b58f89"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ac3c1a92c0b9f40f",
+    "file": "images/00156.jpg",
+    "sha256": "56c96fe8693231527cb383c95e785d71ef121e789061941ed154ae30a6ab1c1d",
+    "sections": [
+      "s688f115ef361"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-8563de646bc070b5",
+    "file": "images/00162.jpg",
+    "sha256": "86e2b69c8748f6f0c5d7970fda8fa25c6dc2670a124b29592f5d5f8e855cf96f",
+    "sections": [
+      "s6119657155da"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1c5a725c6ce5b78c",
+    "file": "images/00168.jpg",
+    "sha256": "bcd9c5d903d4af12593e377f0d94a2d36d60dca2c7eab23cb9ccee8955b22114",
+    "sections": [
+      "s8293c59db95e"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2b7eb6c91e6e3bfa",
+    "file": "images/00174.jpg",
+    "sha256": "16f1172007c8422caf6ad31069233c2247e2ce07d722cc266cdab669aa269f1d",
+    "sections": [
+      "sa9ec1954301a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-2680f8f7bc0fb0ec",
+    "file": "images/00180.jpg",
+    "sha256": "8a14f7fd43932cba70eb6d6ce5672ce5678d5896e8b590abd40eb7d0b6d0064d",
+    "sections": [
+      "s369f681a3ddd"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c53450812ac61ecd",
+    "file": "images/00186.jpg",
+    "sha256": "72f6cf53b4d5533eedf8282d16c1645c0340536a39dec1aad362f2d0b88b13df",
+    "sections": [
+      "sdf4ae867c610"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ff9992b5a7f3e8b5",
+    "file": "images/00192.jpg",
+    "sha256": "4857a8e3dfade405a23c8c4ab98cc1169b64c43ba8e94d3222a2318ab0011345",
+    "sections": [
+      "s1aa0c682e90d"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3251d58f1222fdb3",
+    "file": "images/00198.jpg",
+    "sha256": "0d3c9e2450dd099fd610821d217dc56b4bbd6cc6d6a73d6ae560e5f26c6d4d69",
+    "sections": [
+      "s2c3a820e464d"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-acb83c8b635dddad",
+    "file": "images/00204.jpg",
+    "sha256": "8ae14dd288a7542e62fe313e38366c32ca319e46e59f25a4684399838b47811e",
+    "sections": [
+      "s2c3a820e464d"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-8b3c8808075dfcb0",
+    "file": "images/00210.jpg",
+    "sha256": "501b22db7ada0bbf85ce467512550f0fa6a9dbac8827bce90dfbc8a8d453ed4c",
+    "sections": [
+      "sa429791b76c6"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3c623a697290fc60",
+    "file": "images/00216.jpg",
+    "sha256": "74f700d5f82e75fc69c0383ac63e59b4ea39ba56aac302e4ff3692ccec72e855",
+    "sections": [
+      "sa719648132eb"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-87e4b69507a88f32",
+    "file": "images/00222.jpg",
+    "sha256": "eacf5ea74c1deefeb9fa23c3159fa01dc8da30da41b5b080e0e916537a8c3375",
+    "sections": [
+      "sa719648132eb"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-736f1e4762dc2219",
+    "file": "images/00230.jpg",
+    "sha256": "15b4f3016d52f9a20f687e81a0a0aba1a062404183d50495b83ea3b0a9127367",
+    "sections": [
+      "sfffefc27f045"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-35551376ab1af94e",
+    "file": "images/00236.jpg",
+    "sha256": "7e8080b636129f3c9f3edc86436940b0a331db034abd340626057b69d4dc3c99",
+    "sections": [
+      "s52c3de336118"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ffd3bf3837def2e7",
+    "file": "images/00242.jpg",
+    "sha256": "279bd1c1c8b2fabdb0bb4f00a092b555f2a607cae7aee991cd405e556d8a9673",
+    "sections": [
+      "s3cc14b715715"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-7b627a5b2481d9e0",
+    "file": "images/00248.jpg",
+    "sha256": "376c6a827886b48796d7388d96c960135866c833579df6253ef6b284ba0145f0",
+    "sections": [
+      "s4d7be8634e56"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-88d59e44c0e8846c",
+    "file": "images/00254.jpg",
+    "sha256": "03bc810880d02fa119a47d0fe5d8fa28624f21e401063d9b0d751c16dd0fde71",
+    "sections": [
+      "s981ef8852e9b"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-89d9866f5861f055",
+    "file": "images/00260.jpg",
+    "sha256": "64048c3030179cc3e68b6d424b02c28a6126e9ddd87263f83c32f7bbc73a917c",
+    "sections": [
+      "sc23e7617e5d6"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-c3ee286b8bcdb820",
+    "file": "images/00034.jpg",
+    "sha256": "ed70b4287d5b7ed92290da2d807b749a27f8659d8b5cadaa3695c7f1d15ebcbe",
+    "sections": [
+      "sd564877569ea"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-ddec87c3e931d4c1",
+    "file": "images/00008.jpg",
+    "sha256": "5226caecc30df28a11f0a0e52c6d84cc64a24ef313374efde82867e25b9a3852",
+    "sections": [
+      "sc91f0ead720c"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-1aaa2f1c521a4130",
+    "file": "images/00048.jpg",
+    "sha256": "eefa514177d158dfd4454cfce5d60579de86bd86805c59dbe91cad51ff787936",
+    "sections": [
+      "sf0157cde5ebd"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e9ea316c2e7535e8",
+    "file": "images/00055.jpg",
+    "sha256": "6a6ed2a95efd88a69413b28aa939c102c230de1c6fd5d34683e1cbbb7192da06",
+    "sections": [
+      "s627c47d2e57a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-e0a23795939bdd39",
+    "file": "images/00014.jpg",
+    "sha256": "8fb6bbb8fdfecf7cb0d41019a6a693f3b8caa7421d157e76c2201e82d7f1b101",
+    "sections": [
+      "s627c47d2e57a"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-887054cca861c69f",
+    "file": "images/00041.jpg",
+    "sha256": "a62d47e297fa66e3d57bebb750aea14a224a84f789f1b48bc18da6a69066be37",
+    "sections": [
+      "sc195d1096b8c"
+    ],
+    "kind": "table",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-3a87920b80247f3b",
+    "file": "images/00020.jpg",
+    "sha256": "9910848766e716a317823ae2f13b8d59e6bc1359d319629b11d2e8b2fc0b095a",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "chart",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-585b138beeaa8a94",
+    "file": "images/00027.jpg",
+    "sha256": "9ad012c445aee68928ad084053d87101e0d7bc925bbe67b9fb0052aea105d2b2",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "chart",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-715a234dd46fb53e",
+    "file": "images/00024.jpg",
+    "sha256": "a1ecbf91744c9d2c12b69586a67145d299aab61a68c813f2e3bfa4176f74298e",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "chart",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-87f5837da5524d15",
+    "file": "images/00031.jpg",
+    "sha256": "c1c5e0302df1ea6ffa364ac49be5f78d53005a01360ef3cd7c228010ba771614",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "chart",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-a5383e52e0da9492",
+    "file": "images/00038.jpg",
+    "sha256": "e406d81ae1a587991db059f565d33dd7276240fd4cbc75236e24f4cd972e0ab3",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "chart",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-8ab741e95f4640be",
+    "file": "images/00045.jpg",
+    "sha256": "560d2ff2db2101cc1e6b1ba7c7f5ba97f0cb240eaf9acc721a64bf47a91753f8",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "chart",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-e5ecefd56c9a766e",
+    "file": "images/00052.jpg",
+    "sha256": "45fcb77cba6a5cbea5553a9664b63813b8b08d947cd405a63cd5686a75312f03",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "chart",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-9ee4b5d06258c222",
+    "file": "images/00059.jpg",
+    "sha256": "f21193fa065dd71615e94cba0b86e329aea8b647b14bb5e373a97f1667e35717",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "chart",
+    "review": "matched",
+    "uncertain": true
+  },
+  {
+    "id": "img-2bca4ebe8aa2a158",
+    "file": "images/00066.jpg",
+    "sha256": "0e197f3a1d901c5eb0afcf97aa74b8b007bcba1ae9b43abfa743b66aa28da548",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  },
+  {
+    "id": "img-de696505f7fa1075",
+    "file": "images/00073.jpg",
+    "sha256": "8eb6ead3d1fb39caab9c7779ab1ae94f89af061210cc33485ebdb499abadb2d8",
+    "sections": [
+      "sfbab52a92fff"
+    ],
+    "kind": "illustration",
+    "review": "matched",
+    "uncertain": false
+  }
+]

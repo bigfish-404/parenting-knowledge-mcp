@@ -28,7 +28,11 @@ PYTHONPATH=. .venv/bin/python tests/test_mcp.py
 
 服务器不会开放网络端口或调用模型。只有本地使用者持有书籍和索引。接入客户端后，被查询到的内容会返回给客户端。
 
-## 查询示例
+## 医学和急救问题
+
+优先调用 `search_medical_evidence(query="发烧抽搐", age_months=18)`。该工具返回核对日期、外部资料、比较说明和证据局限，省略原书主张和操作步骤。书中月龄过滤仅帮助定位，仍须确认指南适用人群。核实原链接、发布日期和当地要求后才能引用。冲突时勿按书执行，证据不足时明确告知尚未核实，禁止退回原书推断。处理紧急情况应优先联系当地急救服务。
+
+## 日常育儿查询示例
 
 可以向连接好的客户端说“孩子睡前总闹，请查育儿知识库，先说明适用月龄和例外，再给出处”。家长可以直接提供月龄。客户应用按以下顺序读取结果。
 
@@ -37,6 +41,23 @@ PYTHONPATH=. .venv/bin/python tests/test_mcp.py
 3. `get_conflicts(claim_id=...)` 只报告显式登记的关系。空列表表示没有记录，不能据此认定各来源一致。
 4. 没有相关卡片时，`search_evidence(query="睡前总闹")` 可查原书，再用返回的 evidence_id 和 offset 阅读上下文。书中观点的适用范围和医学时效须保留。
 5. `list_topics()` 返回各主题的有效卡片数。用 `get_coverage(source_id="aap7")` 查看已导入、有草稿及有有效卡片的节数，未取得记录的指标为 null。
+
+## 核对图表与医学资料
+
+用 `search_images(query="安全座椅")` 搜索图中文字、识别描述和小节标题。可传 `section_id` 只看这一节，或把卡片的 `image_ids` 中的一个值传给 `image_id` 精确查图。省略筛选条件可分页浏览图片。每张图附原书文件名、所有引用小节、模型名、识别文字和比对状态。图片与主张在同一小节出现，仅表明位置相近。遇到 `uncertain=true`、`flagged` 或 `pending`，请结合 `notes` 和原图核对。
+
+用 `get_medical_review(claim_id=...)` 查看原书主张、核查说明及资料标题、网址和日期。原卡的 `medical_review` 字段和 `get_conflicts` 也返回这份记录。用 `search_claims(query="发热", medical_status="conflict")` 查存在分歧的卡片。医学核查只描述可查资料与原书主张的关系，所有经核查的卡片仍按历史资料展示，不给个体行动指令。
+
+| medical_review.status | 含义 |
+|---|---|
+| consistent | 核查资料支持该主张 |
+| partial | 部分前提或细节未获支持 |
+| conflict | 核查资料和原书有明确分歧 |
+| unresolved | 已尝试核查，证据不足 |
+
+整个 `medical_review` 为 null 时表示未收录核查记录。`get_coverage()` 的 `medical_reviews` 按有效卡片统计各核查状态，`image_reviews` 按唯一图片文件统计各比对状态，`image_files` 是原书所引用的唯一图片文件数。
+
+构建优先读取 `knowledge/medical/reviews.json`，该文件不存在时才使用 `local/medical.json`。两者都缺失时核查记录为空。可选图片索引 `local/images/index.json` 须配套 `local/images/files/` 中按摘要保存的原图。存在这些输入时，构建会核对来源版本、图像摘要、小节引用以及主张文本摘要。索引或实际使用的核查文件更新后重新运行构建命令。实书测试会在有附加数据时核对图片与小节关联，并按核查状态各抽一张卡检查返回内容。
 
 ## 快照和限制
 
