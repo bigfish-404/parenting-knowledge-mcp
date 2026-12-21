@@ -10,17 +10,20 @@ else:
 import argparse
 
 # Remove search referrals and failed-login parameters, preserving document selectors.
-DROP = set("nfstatus nfstatusdescription nftoken trk psafe_param kbid aitrk autologincheck sc_cid form gclid fbclid".split())
+DROP = set("nfstatus nfstatusdescription nftoken trk psafe_param kbid aitrk autologincheck sc_cid form gclid fbclid cdc_aaref_val".split())
 AUTHORITIES = set("""gov who.int nhs.uk nice.org.uk aap.org healthychildren.org heart.org
 aad.org aaos.org ada.org ameriburn.org idsociety.org aapd.org aacap.org aapos.org acog.org aao.org
-ahajournals.org hematology.org asha.org auanet.org urologyhealth.org aaaai.org acaai.org aafp.org redcross.org poison.org""".split())
+diabetesjournals.org chestnet.org posna.org bfmed.org hcvguidelines.org smfm.org aaidd.org aacpdm.org spinabifidaassociation.org ahajournals.org hematology.org asha.org auanet.org urologyhealth.org aaaai.org acaai.org aafp.org redcross.org poison.org""".split())
 
 def trusted(host):
     return host == 'entnet.org' or any(host == domain or host.endswith('.'+domain) for domain in AUTHORITIES)
 
 def clean(url):
     u=urlsplit(url)
-    query=urlencode([(k,v) for k,v in parse_qsl(u.query,keep_blank_values=True)
+    params=parse_qsl(u.query,keep_blank_values=True)
+    if (u.hostname or '').removeprefix('www.') == 'healthychildren.org':
+        params=[(k,v) for k,v in params if k.lower() in ('symptom','lang','language','id')]
+    query=urlencode([(k,v) for k,v in params
                      if k.lower() not in DROP and not k.lower().startswith('utm_')])
     return u._replace(query=query,fragment=u.fragment if u.fragment.startswith('page=') else '').geturl()
 
@@ -38,7 +41,7 @@ def trace(path):
         item=obj.get('item',{})
         if obj.get('type')!='item.completed' or item.get('type')!='web_search':continue
         for r in item.get('results') or []:
-            if not r.get('url'):continue
+            if not r.get('url') or r.get('snippet') == 'Total lines: 0' or r.get('title') == 'Internal Error':continue
             u=norm(r['url'])
             seen.add(u)
             if 'view' in r.get('ref_id',''):opened.add(u)
@@ -66,6 +69,7 @@ def summarize(publish=False):
                 r.update(status='unresolved',reason='本批检索日志无法验证直接来源，暂不采纳判断。')
             elif r['status'] in ('consistent','conflict') and (len(sources)!=len(r['sources']) or not any(s['evidence_access']=='opened' for s in sources)):
                 r.update(status='partial',reason='直接来源核验不完整，待复查。'+r['reason'])
+            sources.sort(key=lambda s:s['evidence_access'] != 'opened')
             r.update(sources=sources,checked_at=job['at'][:10],review_batch=p.stem)
             verified[cid]=r
     print('Reviewed',len(verified),'of',len(book),Counter(r['status'] for r in verified.values()),'missing URL refs',len(discarded))
