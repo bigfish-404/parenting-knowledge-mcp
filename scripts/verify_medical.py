@@ -10,7 +10,7 @@ else:
 import argparse
 
 # Remove search referrals and failed-login parameters, preserving document selectors.
-DROP = set("nfstatus nfstatusdescription nftoken trk psafe_param kbid aitrk autologincheck sc_cid form gclid fbclid cdc_aaref_val".split())
+DROP = set("nfstatus nfstatusdescription nftoken trk psafe_param kbid aitrk autologincheck sc_cid form gclid fbclid xd_co_f swpmtxnonce cdc_aaref_val".split())
 AUTHORITIES = set("""gov who.int nhs.uk nice.org.uk aap.org healthychildren.org heart.org
 aad.org aaos.org ada.org ameriburn.org idsociety.org aapd.org aacap.org aapos.org acog.org aao.org
 diabetesjournals.org chestnet.org posna.org bfmed.org hcvguidelines.org smfm.org aaidd.org aacpdm.org spinabifidaassociation.org ahajournals.org hematology.org asha.org auanet.org urologyhealth.org aaaai.org acaai.org aafp.org redcross.org poison.org""".split())
