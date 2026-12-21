@@ -13,7 +13,7 @@ import argparse
 DROP = set("nfstatus nfstatusdescription nftoken trk psafe_param kbid aitrk autologincheck sc_cid form gclid fbclid".split())
 AUTHORITIES = set("""gov who.int nhs.uk nice.org.uk aap.org healthychildren.org heart.org
 aad.org aaos.org ada.org ameriburn.org idsociety.org aapd.org aacap.org aapos.org acog.org aao.org
-asha.org auanet.org urologyhealth.org aaaai.org acaai.org aafp.org redcross.org poison.org""".split())
+ahajournals.org hematology.org asha.org auanet.org urologyhealth.org aaaai.org acaai.org aafp.org redcross.org poison.org""".split())
 
 def trusted(host):
     return host == 'entnet.org' or any(host == domain or host.endswith('.'+domain) for domain in AUTHORITIES)

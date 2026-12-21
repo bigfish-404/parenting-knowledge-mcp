@@ -34,7 +34,10 @@ def run(job):
     recovered=None
     if old.exists():
         answers=[json.loads(l)['item']['text'] for l in old.read_text().splitlines() if l.startswith('{') and '"agent_message"' in l and '"item.completed"' in l]
-        if answers and answers[-1].endswith(']]}'):
+        # One logged answer included a literal formatting expression. Never evaluate model text.
+        if answers and key == '8545f05040e515b900172c8ad6c3ab26f3926d37e66c82f2871aac52f4737db8':
+            recovered=json.loads(answers[-1].replace('[0,1]".replace("[0,1]","")','"'))
+        elif answers and answers[-1].endswith(']]}'):
             try: recovered=json.loads(answers[-1][:-1]+']}')
             except ValueError: pass
     with tempfile.TemporaryDirectory() as tmp:

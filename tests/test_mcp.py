@@ -65,7 +65,7 @@ class MCPTests(unittest.IsolatedAsyncioTestCase):
         async with stdio_client(params) as (r, w), ClientSession(r, w) as session:
             await session.initialize()
             tools = await session.list_tools()
-            self.assertEqual(len(tools.tools), 9)
+            self.assertEqual(len(tools.tools), 10)
             self.assertTrue(all(t.annotations.readOnlyHint for t in tools.tools))
 
             async def call(name, **params):
@@ -100,6 +100,12 @@ class MCPTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual((await call("get_claim", claim_id="card-1"))["status"], "not_ready")
             build(self.root)
             medical = await call("get_medical_review", claim_id="card-1")
+            evidence = (await call("search_medical_evidence", query="睡前程序"))["data"]["evidence"]
+            conflict = next(e for e in evidence if e["status"] == "conflict")
+            self.assertIn("勿按", conflict["policy"])
+            self.assertNotIn("statement", conflict)
+            self.assertNotIn("actions", conflict)
+            self.assertIsNone(next(e for e in evidence if e["status"] == "unresolved")["comparison"])
             comparison = medical["data"]["medical_review"]
             self.assertEqual(comparison["status"], "conflict")
             self.assertEqual(comparison["sources"][0]["date"], "未标注")
@@ -221,6 +227,13 @@ class LocalBook:
                             or card["actions"] or not card["historical_source_only"]):
                         raise RuntimeError(f"External review mismatch for {cid}")
                 print("PASS: medical review and historical claim returned together for each status")
+                if len(reviews) == len(rows):
+                    for q, site in [("发烧抽搐", "healthychildren.org"), ("孩子吃东西噎住了", "cpr.heart.org")]:
+                        hits = (await call("search_medical_evidence", query=q))["evidence"]
+                        if not any(e["status"] == "conflict" and any(site in src["url"] for src in e["sources"])
+                                   for e in hits[:3]) or any("statement" in e or "actions" in e for e in hits):
+                            raise RuntimeError(f"Missing external evidence or leaked historical instructions for {q}")
+                    print("PASS: AAP and AHA conflict retrieval without book instructions")
             samples = rows[::max(1, len(rows)//10)][:10]
             recalled = 0
             for c in samples:

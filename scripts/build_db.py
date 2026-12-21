@@ -202,9 +202,12 @@ def build(root=ROOT):
                 con.execute("INSERT INTO claims VALUES(?,?,?,?,?)",
                             (c["claim_id"], s["id"], c["domain"], payload, review["status"] if review else None))
                 query_text = " ".join(c["questions"] + c["tags"])
+                context = s["title"]
+                if review and review["status"] != "unresolved":
+                    context += " " + review["reason"]
                 con.execute("INSERT INTO claim_fts(rowid,questions,statement,context) VALUES(?,?,?,?)",
                             (count, " ".join(tokens(query_text)), " ".join(tokens(c["statement"])),
-                             " ".join(tokens(s["title"]))))
+                             " ".join(tokens(context))))
             if medical:
                 raise ValueError(f"Unmatched medical reviews: {len(medical)}")
             if basis != release_basis(root) or raw != sections_path.read_bytes():
