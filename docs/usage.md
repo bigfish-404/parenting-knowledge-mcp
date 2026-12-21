@@ -66,3 +66,9 @@ PYTHONPATH=. .venv/bin/python tests/test_mcp.py
 - 重新导入或修改卡片后重跑构建命令。新库在同一目录构建完毕后原子替换，失败保留旧库。原文缺失或内容变化时，服务会返回 source_unavailable 或 evidence_drift。卡片草稿变化需要主动重建。
 - 紧急撤下卡片时可在 `local/revoked.json` 写入 claim ID 的 JSON 字符串数组。下一次查询就会过滤这些卡片。按小节查询原书仍能查到历史资料。
 - 本地索引位于 `generated/parenting.sqlite`，包含原文与卡片。请勿把该文件或 local 目录随代码一起发布。
+
+## 现行表述与原书追溯
+
+医学检索先看 `search_medical_evidence` 的 `current_statement`，再核实 `sources` 中的机构、地区、日期、来源类型和定位。对已修订的卡，医学检索不再用原书月龄排除结果，适用性标为不确定，须按新证据核对。医学检索省略这些卡的旧主张和包含旧数字的比较文字。没有独立修正时字段为空，不应自行补全。
+
+如需追溯，调用 `get_medical_review(claim_id=...)`。顶层 `statement` 是原书观点，`medical_review.current_statement` 是本次独立表述，`previous_status` 和 `status` 分别记录初次和最新判断，`difference` 说明差异。已有独立表述时，服务将 `reason` 同步为现行表述，兼容只读此字段的旧客户端。未核实项的 `reason` 说明证据缺口。两者对照时不能将历史内容当作现行医疗依据。其他卡仍沿用初次核对格式。筛选和覆盖统计均按最新判断。

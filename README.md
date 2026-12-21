@@ -71,3 +71,7 @@ PATH="$PWD/.venv/bin:$PATH" .venv/bin/python vendor/knowledge-distillation/scrip
 本项目原创代码、测试、结构定义和配套技术文档按 [MIT 许可](LICENSE) 开源。上游快照保留[原作者和许可](vendor/knowledge-distillation/LICENSE)。`knowledge/` 下的书籍衍生卡片、核对记录及索引清单不在代码 MIT 授权范围内。公开可读不代表取得原书、插图或所引网页的再发行权。请自行取得所需的合法书籍版本。项目与美国儿科学会及所引机构无隶属关系，未获其医学背书。
 
 仓库的早期设计与 Issue 记载了私有开发阶段。公开范围包括提交历史、改写卡片、核对结果和讨论。MCP 仍为本地服务。请勿在公开 Issue、PR 或日志中提交孩子的姓名、照片、病历、联系方式、整书内容或访问凭据。
+
+## 医学修订版
+
+已对首轮 138 条分歧和 160 条证据不足记录逐条重查。[修订记录](knowledge/medical/revisions.json)与[原书卡片](knowledge/claims/)用同一 ID 关联。295 条给出独立表述，3 条没有足够依据。医学检索读取 `current_statement`，书中观点保留在 `statement`。参见[核对结果和限制](docs/medical.md)。
