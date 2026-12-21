@@ -8,7 +8,7 @@ import unittest
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
-from scripts.build_db import ROOT, build, digest, read_json, medical_path
+from scripts.build_db import ROOT, build, digest, read_json, effective_reviews
 
 
 class MCPTests(unittest.IsolatedAsyncioTestCase):
@@ -218,7 +218,7 @@ class LocalBook:
             if not rows:
                 raise RuntimeError("No active cards on disk")
             if coverage["medical_reviews"]:
-                reviews = read_json(medical_path(ROOT))
+                reviews = effective_reviews(ROOT)
                 for status in coverage["medical_reviews"]:
                     cid = next(k for k, v in reviews.items() if v["status"] == status)
                     record = await call("get_medical_review", claim_id=cid)
@@ -227,10 +227,18 @@ class LocalBook:
                             or card["actions"] or not card["historical_source_only"]):
                         raise RuntimeError(f"External review mismatch for {cid}")
                 print("PASS: medical review and historical claim returned together for each status")
+                changed = [cid for cid, value in reviews.items() if "previous_status" in value]
+                if changed:
+                    original = {r["claim_id"]:r["statement"] for r in rows}
+                    for cid in changed:
+                        rec = await call("get_medical_review", claim_id=cid)
+                        if rec["statement"] != original[cid] or rec["medical_review"] != reviews[cid]:
+                            raise RuntimeError(f"Correction or book statement mismatch: {cid}")
+                    print(f"PASS: {len(changed)} revisions and historical statements checked via stdio")
                 if len(reviews) == len(rows):
                     for q, site in [("发烧抽搐", "healthychildren.org"), ("孩子吃东西噎住了", "cpr.heart.org")]:
                         hits = (await call("search_medical_evidence", query=q))["evidence"]
-                        if not any(e["status"] == "conflict" and any(site in src["url"] for src in e["sources"])
+                        if not any(e["status"] == "conflict" and (not changed or e["current_statement"]) and any(site in src["url"] for src in e["sources"])
                                    for e in hits[:3]) or any("statement" in e or "actions" in e for e in hits):
                             raise RuntimeError(f"Missing external evidence or leaked historical instructions for {q}")
                     print("PASS: AAP and AHA conflict retrieval without book instructions")

@@ -37,6 +37,39 @@ def medical_path(root):
     return published if published.is_file() else root / "local/medical.json"
 
 
+REVISION_PATH = Path("knowledge/medical/revisions.json")
+
+
+def effective_reviews(root):
+    path = medical_path(root)
+    base = read_json(path) if path.is_file() else {}
+    if not isinstance(base, dict):
+        raise ValueError("Expected medical reviews indexed by claim ID")
+    if not (root / REVISION_PATH).is_file():
+        return base
+    changes = read_json(root / REVISION_PATH)
+    expected = {k for k, v in base.items() if v["status"] in ("conflict", "unresolved")}
+    if set(changes) != expected:
+        raise ValueError("Missing or unexpected medical revision")
+    for cid, item in changes.items():
+        prior = base[cid]
+        statement = item["current_statement"]
+        unresolved = item["status"] == "unresolved"
+        if (prior["status"] != item["previous_status"]
+                or prior["statement_sha256"] != item["statement_sha256"]
+                or (unresolved and (statement is not None or prior["status"] == "conflict"))
+                or (not unresolved and (not isinstance(statement, str) or not statement.strip()))
+                or any(s["evidence_access"] != "opened" or not s["url"].startswith("https://")
+                       or not all(s[k].strip() for k in ("issuer", "kind", "locator"))
+                       for s in item["sources"])):
+            raise ValueError(f"Invalid medical revision for {cid}")
+        # Older stdio clients display only reason. Never send the old threshold as advice.
+        if statement:
+            item = dict(item, difference=item["reason"], reason=statement)
+        base[cid] = item
+    return base
+
+
 def release_basis(root):
     """Detect a newer import or rendered card set even while the old database exists."""
     state = {}
@@ -47,6 +80,11 @@ def release_basis(root):
     if path.is_file():
         state[str(path.relative_to(root))] = digest(path.read_bytes())
     return state
+
+
+def revision_digest(root):
+    path = root / REVISION_PATH
+    return digest(path.read_bytes()) if path.is_file() else None
 
 
 def medical_record(card, records):
@@ -135,6 +173,7 @@ def build(root=ROOT):
     target.parent.mkdir(parents=True, exist_ok=True)
     sections_path = root / "local/sections.json"
     basis = release_basis(root)
+    revision_sha = revision_digest(root)
     manifest = read_json(root / "local/manifest.json")
     raw = sections_path.read_bytes()
     sections = json.loads(raw)
@@ -151,10 +190,7 @@ def build(root=ROOT):
     sha.update(raw)
     sha.update(json.dumps(manifest, sort_keys=True).encode())
     sha.update(json.dumps(basis, sort_keys=True).encode())
-    review_path = medical_path(root)
-    medical = read_json(review_path) if review_path.is_file() else {}
-    if not isinstance(medical, dict):
-        raise ValueError("Expected medical reviews indexed by claim ID")
+    medical = effective_reviews(root)
     with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as f:
         tmp = Path(f.name)
     try:
@@ -204,15 +240,17 @@ def build(root=ROOT):
                 query_text = " ".join(c["questions"] + c["tags"])
                 context = s["title"]
                 if review and review["status"] != "unresolved":
-                    context += " " + review["reason"]
+                    context += " " + (review.get("current_statement") or review["reason"])
                 con.execute("INSERT INTO claim_fts(rowid,questions,statement,context) VALUES(?,?,?,?)",
                             (count, " ".join(tokens(query_text)), " ".join(tokens(c["statement"])),
                              " ".join(tokens(context))))
             if medical:
                 raise ValueError(f"Unmatched medical reviews: {len(medical)}")
-            if basis != release_basis(root) or raw != sections_path.read_bytes():
+            if (basis != release_basis(root) or raw != sections_path.read_bytes()
+                    or revision_sha != revision_digest(root)):
                 raise ValueError("Snapshot inputs changed during build")
             metadata = dict(snapshot_id=sha.hexdigest()[:24], source_id=manifest["source_id"], basis=basis,
+                            revision_sha256=revision_sha,
                             source_revision=manifest["sha256"], sections_sha256=digest(raw),
                             sections=len(sections), active=count, sections_with_drafts=len(drafted),
                             image_files=len({x["file"] for x in manifest.get("images", [])}),
